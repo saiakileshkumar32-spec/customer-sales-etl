@@ -1,0 +1,1041 @@
+TransactionID,CustomerID,CustomerName,Product,Category,Quantity,UnitPrice,Store,City,State,OrderDate,PaymentMethod
+T00137,C0070,linda garcia,Blender,Appliances,6,193.05,Store-E,New York,NY,16-Apr-2024,Debit Card
+T00629,C0146,   ,Smartphone,Electronics,5,309.66,Store-C,Chicago,IL,08/08/2024,Cash
+T00185,C0018,ELIZABETH BROWN,Smartphone,Electronics,7,345.1,Store-E,Phoenix,AZ,11/20/2024,Credit Card
+T00032,C0123,patricia brown,  Smartphone  ,Electronics,2,327.62,Store-A,Dallas,TX,15-Apr-2024,Cash
+T00678,C0250,   ,Office Chair,Furniture,1,287.8,Store-C,  Phoenix  ,AZ,17-Dec-2024,Cash
+T00937,C0263,james brown,Microwave,Appliances,8,147.22,Store-A,New York,NY,2024/13/40,Credit Card
+T00290,C0169,elizabeth williams,Jeans,Apparel,10,344.83,Store-B,Boston,MA,03/19/2024,Debit Card
+T00328,C0051,susan jones,Smartphone,Electronics,6,218.73,Store-E,Los Angeles,CA,11/24/2024,Gift Card
+T00492,C0176,ELIZABETH WILSON,Monitor,Electronics,8,347.43,Store-D,San Francisco,CA,2024/13/40,Debit Card
+T00395,C0220,,Bookshelf,Furniture,4,426.66,Store-B,  Los Angeles  ,CA,2024-06-06,Credit Card
+T00667,C0274,david lopez,  Jeans  ,Apparel,3,166.92,Store-D,San Francisco,CA,10/01/2024,Gift Card
+T00546,C0238,  SUSAN ANDERSON  ,  Sneakers  ,Apparel,3,-399.05,Store-A,Boston,MA,04/07/2024,Debit Card
+T00870,C0037,james brown,Keyboard,Electronics,10,337.16,Store-B,Miami,FL,2024-05-04,Debit Card
+T00762,C0019,richard martinez,Sneakers,Apparel,3,245.91,Store-A,  Dallas  ,TX,2024-01-28,Cash
+T00257,C0102,michael johnson,Microwave,Appliances,9,405.96,Store-E,Houston,TX,12-May-2024,Gift Card
+T00077,C0089,SUSAN GARCIA,  Desk  ,Furniture,9,35.63,Store-D,Dallas,TX,09/17/2024,Cash
+T00774,C0041,barbara smith,Blender,Appliances,,,Store-D,  San Francisco  ,CA,2024-12-22,Cash
+T00851,C0085,susan lopez,Keyboard,Electronics,7,479.24,Store-D,  Dallas  ,TX,2024-06-05,Debit Card
+T00332,C0221,JOHN HERNANDEZ,Coffee Maker,Appliances,2,464.65,Store-A,Houston,TX,2024-12-09,Credit Card
+T00630,C0021,SUSAN RODRIGUEZ,Coffee Maker,Appliances,4,74.8,Store-E,Miami,FL,not-a-date,Cash
+T00969,C0056,  jennifer davis  ,Office Chair,Furniture,9,-53.23,Store-A,Phoenix,AZ,2024-04-17,PayPal
+T00812,C0031,,Smartphone,Electronics,5,352.23,Store-A,  Chicago  ,IL,2024-11-09,Cash
+T00378,C0292,robert lopez,Smartphone,Electronics,5,86.25,Store-E,New York,NY,2024/13/40,Gift Card
+T00723,C0211,BARBARA MARTINEZ,  Blender  ,Appliances,,335.72,Store-D,New York,NY,04/13/2024,PayPal
+T00623,C0186,elizabeth jones,Smartphone,Electronics,9,161.88,Store-C,Miami,FL,02/23/2024,PayPal
+T00430,C0210,  barbara garcia  ,Keyboard,Electronics,8,335.27,Store-D,San Francisco,CA,,Credit Card
+T00917,C0233,elizabeth johnson,Smartphone,Electronics,1,143.23,Store-B,Los Angeles,CA,31-02-2024,Debit Card
+T00087,C0171,david johnson,  T-Shirt  ,Apparel,6,175.68,Store-C,Houston,TX,31-02-2024,Debit Card
+T00319,C0072,MICHAEL RODRIGUEZ,Bookshelf,Furniture,7,357.33,Store-D,Phoenix,AZ,2024/13/40,Cash
+T00591,C0291,   ,Keyboard,Electronics,7,154.03,Store-D,Chicago,IL,not-a-date,Debit Card
+T00175,C0253,  elizabeth martinez  ,Office Chair,Furniture,6,18.96,Store-B,Chicago,IL,02/02/2024,Gift Card
+T00209,C0174,elizabeth lopez,Headphones,Electronics,1,340.57,Store-E,  Houston  ,TX,11/24/2024,PayPal
+T00520,C0075,MICHAEL SMITH,Office Chair,Furniture,10,78.62,Store-E,Chicago,IL,,Debit Card
+T00971,C0016,michael lopez,Laptop,Electronics,6,266.42,Store-E,  Miami  ,FL,04/22/2024,Gift Card
+T00954,C0058,elizabeth davis,Office Chair,Furniture,,,Store-C,  Seattle  ,WA,09/17/2024,Debit Card
+T00114,C0192,linda williams,Blender,Appliances,5,114.32,Store-E,Los Angeles,CA,09/26/2024,Debit Card
+T00440,C0108,  linda garcia  ,  Coffee Maker  ,Appliances,10,405.17,Store-D,  Dallas  ,TX,2024/13/40,Gift Card
+T00555,C0209,linda anderson,Keyboard,Electronics,6,-448.77,Store-A,Dallas,TX,not-a-date,Credit Card
+T00540,C0040,   ,  Headphones  ,Electronics,3,-185.8,Store-D,  Seattle  ,WA,03/16/2024,Gift Card
+T00060,C0080,david lopez,Blender,Appliances,4,72.15,Store-A,Seattle,WA,14-Oct-2024,Credit Card
+T00549,C0188,SUSAN MARTINEZ,Keyboard,Electronics,8,-430.21,Store-E,Los Angeles,CA,31-02-2024,Cash
+T00695,C0154,william davis,Notebook,Stationery,7,248.84,Store-E,New York,NY,22-May-2024,PayPal
+T00690,C0176,  linda miller  ,Microwave,Appliances,8,436.04,Store-B,Boston,MA,2024-05-20,Debit Card
+T00200,C0245,michael hernandez,Office Chair,Furniture,8,390.98,Store-A,Miami,FL,2024-12-12,Cash
+T00779,C0220,john garcia,Bookshelf,Furniture,4,11.42,Store-E,  Boston  ,MA,11-May-2024,Debit Card
+T00735,C0298,elizabeth brown,Bookshelf,Furniture,8,210.19,Store-E,New York,NY,24-Jul-2024,Cash
+T00443,C0039,barbara brown,Notebook,Stationery,-2,440.65,Store-B,Dallas,TX,2024-05-03,Credit Card
+T00517,C0102,,Desk,Furniture,-4,168.95,Store-C,  Houston  ,TX,2024/13/40,Cash
+T00948,C0180,DAVID DAVIS,Notebook,Stationery,-2,204.99,Store-C,Dallas,TX,18-Jun-2024,PayPal
+T00281,C0062,jennifer garcia,Blender,Appliances,10,391.16,Store-B,New York,NY,not-a-date,Cash
+T00322,C0046,  linda rodriguez  ,Pen Set,Stationery,9,491.92,Store-A,Los Angeles,CA,26-Sep-2024,Gift Card
+T00050,C0078,linda lopez,Desk,Furniture,4,208.33,Store-A,  Chicago  ,IL,2024-10-11,PayPal
+T00888,C0191,richard johnson,  Microwave  ,Appliances,10,345.54,Store-E,  San Francisco  ,CA,12-Mar-2024,PayPal
+T00110,C0254,john smith,Bookshelf,Furniture,1,91.66,Store-C,Boston,MA,2024-01-10,Cash
+T00981,C0207,patricia miller,  Smartphone  ,Electronics,8,415.26,Store-A,Phoenix,AZ,16-Sep-2024,Debit Card
+T00900,C0200,william davis,  Smartphone  ,Electronics,2,459.47,Store-E,Phoenix,AZ,2024-09-24,Credit Card
+T00679,C0012,jennifer martinez,Blender,Appliances,8,-314.31,Store-C,Dallas,TX,2024/13/40,PayPal
+T00962,C0009,john williams,Jeans,Apparel,6,290.33,Store-E,Boston,MA,not-a-date,Credit Card
+T00011,C0209,elizabeth davis,Bookshelf,Furniture,4,363.06,Store-A,Houston,TX,31-02-2024,Credit Card
+T00502,C0066,WILLIAM DAVIS,Monitor,Electronics,2,301.56,Store-B,  Chicago  ,IL,2024-05-28,Credit Card
+T00524,C0178,robert wilson,Pen Set,Stationery,3,-99.89,Store-D,Chicago,IL,2024-02-14,PayPal
+T00662,C0018,elizabeth garcia,Coffee Maker,Appliances,9,97.28,Store-A,New York,NY,31-02-2024,Cash
+T00071,C0004,john wilson,Bookshelf,Furniture,1,-154.2,Store-D,Phoenix,AZ,07/18/2024,Gift Card
+T00060,C0080,david lopez,Blender,Appliances,4,72.15,Store-A,Seattle,WA,14-Oct-2024,Credit Card
+T00627,C0261,richard davis,  Headphones  ,Electronics,7,371.65,Store-A,Dallas,TX,31-02-2024,Cash
+T00262,C0274,david martinez,Notebook,Stationery,9,300.8,Store-C,San Francisco,CA,2024-04-26,PayPal
+T00362,C0014,robert davis,Office Chair,Furniture,8,-413.99,Store-B,Phoenix,AZ,not-a-date,Cash
+T00399,C0073,john johnson,Smartphone,Electronics,3,465.51,Store-C,  Miami  ,FL,16-Mar-2024,Cash
+T00343,C0054,elizabeth wilson,Office Chair,Furniture,,108.75,Store-E,New York,NY,2024-01-16,Credit Card
+T00437,C0072,  mary jones  ,T-Shirt,Apparel,9,84.9,Store-C,Chicago,IL,20-Apr-2024,Cash
+T00531,C0052,william williams,Keyboard,Electronics,8,485.34,Store-A,  Los Angeles  ,CA,2024-01-25,Debit Card
+T00333,C0200,  DAVID HERNANDEZ  ,Headphones,Electronics,5,14.29,Store-C,Los Angeles,CA,31-02-2024,PayPal
+T00140,C0170,david hernandez,Headphones,Electronics,6,308.28,Store-D,  Los Angeles  ,CA,02/09/2024,Gift Card
+T00882,C0216,  JOHN GARCIA  ,  Blender  ,Appliances,2,83.74,Store-B,Phoenix,AZ,2024-03-14,PayPal
+T00760,C0056,DAVID JONES,Desk,Furniture,8,383.17,Store-D,Miami,FL,2024-10-14,Debit Card
+T00313,C0074,richard davis,Keyboard,Electronics,8,158.64,Store-E,Los Angeles,CA,06/13/2024,Cash
+T00925,C0231,  jennifer miller  ,Bookshelf,Furniture,2,92.72,Store-A,Boston,MA,31-02-2024,Credit Card
+T00142,C0023,   ,Pen Set,Stationery,8,228.96,Store-A,  Dallas  ,TX,2024-06-21,Debit Card
+T00199,C0171,SUSAN LOPEZ,Desk,Furniture,10,493.39,Store-B,Dallas,TX,,Debit Card
+T00175,C0253,  elizabeth martinez  ,Office Chair,Furniture,6,18.96,Store-B,Chicago,IL,02/02/2024,Gift Card
+T00718,C0208,patricia hernandez,Smartphone,Electronics,6,-242.98,Store-B,Chicago,IL,not-a-date,Cash
+T00949,C0233,william anderson,Keyboard,Electronics,10,166.09,Store-E,Phoenix,AZ,2024-02-13,Gift Card
+T00089,C0255,michael garcia,Microwave,Appliances,6,203.01,Store-E,Houston,TX,not-a-date,PayPal
+T00843,C0205,mary lopez,Keyboard,Electronics,4,128.13,Store-C,Boston,MA,not-a-date,Cash
+T00306,C0034,jennifer wilson,Blender,Appliances,6,14.27,Store-C,Miami,FL,06/13/2024,Gift Card
+T00102,C0206,  jennifer wilson  ,Monitor,Electronics,7,493.46,Store-A,  San Francisco  ,CA,31-02-2024,Debit Card
+T00311,C0146,  jennifer jones  ,Monitor,Electronics,9,107.26,Store-B,  New York  ,NY,not-a-date,Debit Card
+T00860,C0222,jennifer smith,  Microwave  ,Appliances,9,495.6,Store-E,San Francisco,CA,07/07/2024,Debit Card
+T00452,C0091,SUSAN RODRIGUEZ,Laptop,Electronics,3,134.69,Store-A,  Chicago  ,IL,not-a-date,Cash
+T00097,C0015,,  Keyboard  ,Electronics,10,462.35,Store-E,San Francisco,CA,not-a-date,PayPal
+T00815,C0081,richard rodriguez,T-Shirt,Apparel,4,68.03,Store-E,Phoenix,AZ,2024-02-14,PayPal
+T00793,C0085,michael lopez,Laptop,Electronics,-2,107.14,Store-D,Houston,TX,05/26/2024,Credit Card
+T00031,C0195,jennifer brown,Laptop,Electronics,3,94.96,Store-D,Los Angeles,CA,2024-02-16,Gift Card
+T00159,C0147,james smith,Office Chair,Furniture,2,-38.43,Store-E,Seattle,WA,not-a-date,Gift Card
+T00689,C0187,  ELIZABETH JONES  ,Keyboard,Electronics,7,117.82,Store-E,San Francisco,CA,06-Oct-2024,Debit Card
+T00055,C0026,david miller,Jeans,Apparel,5,151.14,Store-D,Miami,FL,05/25/2024,Gift Card
+T00024,C0292,MICHAEL HERNANDEZ,Blender,Appliances,5,99.96,Store-E,Phoenix,AZ,05/10/2024,PayPal
+T00612,C0144,jennifer miller,  Blender  ,Appliances,5,273.0,Store-B,Chicago,IL,08-Sep-2024,Gift Card
+T00740,C0062,  susan williams  ,Sneakers,Apparel,4,388.0,Store-A,San Francisco,CA,31-02-2024,PayPal
+T00645,C0042,linda lopez,Desk,Furniture,9,479.94,Store-D,Boston,MA,2024-07-05,Debit Card
+T00634,C0135,patricia lopez,Desk,Furniture,4,-38.29,Store-E,Los Angeles,CA,06/16/2024,Cash
+T00602,C0294,jennifer johnson,Smartphone,Electronics,6,421.14,Store-B,Los Angeles,CA,22-Aug-2024,Debit Card
+T00179,C0172,mary anderson,Keyboard,Electronics,4,163.16,Store-C,Dallas,TX,03-Dec-2024,Cash
+T00004,C0088,   ,T-Shirt,Apparel,5,343.36,Store-B,Dallas,TX,07/09/2024,Cash
+T00278,C0131,william brown,Microwave,Appliances,7,165.11,Store-D,Dallas,TX,2024-07-01,Cash
+T00594,C0265,william lopez,  Monitor  ,Electronics,6,65.11,Store-D,  Houston  ,TX,11/21/2024,Cash
+T00293,C0139,JAMES MILLER,Pen Set,Stationery,7,73.07,Store-B,Dallas,TX,04/25/2024,Credit Card
+T00299,C0244,james martinez,Laptop,Electronics,1,428.43,Store-D,  Miami  ,FL,10/01/2024,Gift Card
+T00817,C0148,mary jones,Keyboard,Electronics,8,268.71,Store-B,Seattle,WA,06/08/2024,Cash
+T00874,C0283,david davis,Jeans,Apparel,4,71.08,Store-B,  Houston  ,TX,12-Dec-2024,Credit Card
+T00232,C0144,MARY WILLIAMS,Keyboard,Electronics,8,388.51,Store-B,Dallas,TX,2024-04-09,Credit Card
+T00211,C0230,patricia johnson,  Microwave  ,Appliances,,323.44,Store-D,Houston,TX,2024-02-16,Credit Card
+T00459,C0077,james davis,Blender,Appliances,7,411.82,Store-B,Houston,TX,2024/13/40,Gift Card
+T00924,C0294,robert rodriguez,Office Chair,Furniture,10,95.28,Store-D,Los Angeles,CA,2024/13/40,PayPal
+T00933,C0064,,Jeans,Apparel,6,286.75,Store-E,Phoenix,AZ,11-Dec-2024,Cash
+T00320,C0234,  john johnson  ,Keyboard,Electronics,-1,443.02,Store-E,San Francisco,CA,31-02-2024,Gift Card
+T00406,C0217,linda jones,Keyboard,Electronics,6,247.36,Store-E,Dallas,TX,2024-11-14,Credit Card
+T00064,C0246,,Bookshelf,Furniture,-5,323.45,Store-D,Miami,FL,not-a-date,Credit Card
+T00320,C0234,  john johnson  ,Keyboard,Electronics,-1,443.02,Store-E,San Francisco,CA,31-02-2024,Gift Card
+T00469,C0079,mary hernandez,Office Chair,Furniture,3,269.65,Store-B,New York,NY,01/22/2024,PayPal
+T00441,C0117,mary williams,Desk,Furniture,10,37.35,Store-C,Miami,FL,01-Nov-2024,Gift Card
+T00101,C0292,richard miller,Pen Set,Stationery,2,441.82,Store-C,Houston,TX,,Gift Card
+T00337,C0297,DAVID ANDERSON,Microwave,Appliances,4,335.32,Store-A,  New York  ,NY,2024-03-16,PayPal
+T00451,C0059,,  Desk  ,Furniture,1,41.5,Store-D,Phoenix,AZ,25-Oct-2024,Credit Card
+T00409,C0214,RICHARD WILLIAMS,Coffee Maker,Appliances,9,-371.56,Store-C,Miami,FL,,Cash
+T00108,C0123,ROBERT RODRIGUEZ,Headphones,Electronics,5,110.92,Store-E,Dallas,TX,2024-04-02,PayPal
+T00169,C0021,david jones,T-Shirt,Apparel,8,64.36,Store-C,  Chicago  ,IL,08-Dec-2024,PayPal
+T00040,C0038,linda johnson,Blender,Appliances,6,30.43,Store-A,Seattle,WA,2024-10-10,Debit Card
+T00199,C0171,SUSAN LOPEZ,Desk,Furniture,10,493.39,Store-B,Dallas,TX,,Debit Card
+T00238,C0086,WILLIAM SMITH,Office Chair,Furniture,-1,298.21,Store-B,Phoenix,AZ,2024-07-20,Cash
+T00576,C0144,patricia martinez,Microwave,Appliances,7,335.78,Store-D,San Francisco,CA,25-May-2024,Credit Card
+T00193,C0157,richard smith,Sneakers,Apparel,-1,70.5,Store-C,Boston,MA,28-Jul-2024,PayPal
+T00705,C0045,richard johnson,Pen Set,Stationery,2,284.83,Store-D,Houston,TX,2024-04-25,PayPal
+T00724,C0300,ROBERT WILLIAMS,Jeans,Apparel,6,,Store-B,Miami,FL,22-Mar-2024,Cash
+T00067,C0027,david wilson,Smartphone,Electronics,9,65.5,Store-E,Miami,FL,02/19/2024,Debit Card
+T00068,C0286,elizabeth brown,  Pen Set  ,Stationery,6,186.94,Store-C,  Chicago  ,IL,23-May-2024,Cash
+T00921,C0240,susan rodriguez,Monitor,Electronics,1,113.34,Store-E,Los Angeles,CA,07/04/2024,Debit Card
+T00498,C0295,patricia lopez,  Keyboard  ,Electronics,5,108.83,Store-B,Seattle,WA,07/22/2024,Credit Card
+T00214,C0098,susan miller,Office Chair,Furniture,7,307.37,Store-A,Seattle,WA,2024-01-21,PayPal
+T00831,C0079,linda rodriguez,Headphones,Electronics,5,93.47,Store-B,Los Angeles,CA,01/11/2024,Cash
+T00835,C0155,susan martinez,Pen Set,Stationery,4,321.03,Store-B,  Chicago  ,IL,15-Apr-2024,PayPal
+T00650,C0295,william martinez,Keyboard,Electronics,5,284.01,Store-E,Los Angeles,CA,2024/13/40,Debit Card
+T00351,C0172,mary rodriguez,Jeans,Apparel,1,91.76,Store-A,Dallas,TX,12/25/2024,Debit Card
+T00862,C0050,JENNIFER ANDERSON,T-Shirt,Apparel,6,210.69,Store-E,New York,NY,31-02-2024,Gift Card
+T00603,C0072,  DAVID HERNANDEZ  ,Desk,Furniture,9,100.19,Store-C,San Francisco,CA,2024-10-18,Cash
+T00559,C0212,mary garcia,Sneakers,Apparel,8,61.68,Store-D,  Chicago  ,IL,06/26/2024,Gift Card
+T00878,C0110,william davis,Sneakers,Apparel,7,370.61,Store-A,  New York  ,NY,not-a-date,Cash
+T00788,C0123,mary wilson,  Sneakers  ,Apparel,9,408.11,Store-E,  Phoenix  ,AZ,11/27/2024,PayPal
+T00974,C0139,richard lopez,Bookshelf,Furniture,9,,Store-C,Boston,MA,03-Dec-2024,Debit Card
+T00746,C0252,david miller,  Jeans  ,Apparel,5,226.71,Store-A,Boston,MA,,PayPal
+T00309,C0003,linda miller,Keyboard,Electronics,9,70.69,Store-A,Los Angeles,CA,2024-10-28,Cash
+T00707,C0295,william davis,Bookshelf,Furniture,5,294.27,Store-E,Dallas,TX,07-Mar-2024,Debit Card
+T00405,C0207,james anderson,Jeans,Apparel,3,386.58,Store-B,  Los Angeles  ,CA,,Gift Card
+T00003,C0041,mary smith,Headphones,Electronics,10,184.01,Store-A,Boston,MA,21-Aug-2024,Debit Card
+T00431,C0292,patricia martinez,Office Chair,Furniture,5,66.27,Store-D,New York,NY,01/04/2024,Credit Card
+T00545,C0257,james garcia,Smartphone,Electronics,8,-160.72,Store-D,Miami,FL,2024-03-23,Cash
+T00771,C0120,  barbara johnson  ,Monitor,Electronics,4,463.65,Store-A,New York,NY,11/17/2024,PayPal
+T00345,C0104,barbara brown,Sneakers,Apparel,10,196.73,Store-A,San Francisco,CA,01/09/2024,Credit Card
+T00980,C0260,barbara brown,Keyboard,Electronics,8,442.3,Store-A,San Francisco,CA,2024-01-26,Cash
+T00987,C0244,patricia lopez,Bookshelf,Furniture,10,85.81,Store-A,Dallas,TX,02-Apr-2024,Cash
+T00785,C0233,robert davis,Keyboard,Electronics,9,224.85,Store-E,  Seattle  ,WA,2024-01-04,Cash
+T00484,C0087,BARBARA MILLER,Headphones,Electronics,6,138.17,Store-A,  Los Angeles  ,CA,,PayPal
+T00916,C0199,,Sneakers,Apparel,7,,Store-A,  Miami  ,FL,27-Apr-2024,Credit Card
+T00358,C0013,JAMES WILLIAMS,Keyboard,Electronics,8,60.6,Store-B,Miami,FL,2024-02-11,Gift Card
+T00558,C0255,david smith,Blender,Appliances,2,403.94,Store-E,Miami,FL,not-a-date,Cash
+T00586,C0056,barbara johnson,T-Shirt,Apparel,-5,486.78,Store-E,Seattle,WA,08/17/2024,Cash
+T00722,C0206,,Bookshelf,Furniture,10,105.09,Store-E,San Francisco,CA,15-Aug-2024,Debit Card
+T00965,C0065,  susan martinez  ,Office Chair,Furniture,8,482.18,Store-E,Miami,FL,11-Feb-2024,Cash
+T00881,C0032,susan brown,Laptop,Electronics,3,27.38,Store-B,Houston,TX,01/04/2024,Cash
+T00219,C0288,david lopez,Blender,Appliances,1,229.03,Store-E,Chicago,IL,2024-12-10,PayPal
+T00360,C0228,linda anderson,Keyboard,Electronics,6,-175.74,Store-D,Phoenix,AZ,31-02-2024,Debit Card
+T00754,C0201,jennifer davis,Microwave,Appliances,3,475.46,Store-C,New York,NY,04/06/2024,Cash
+T00548,C0181,  robert williams  ,  Keyboard  ,Electronics,2,230.13,Store-B,Houston,TX,,PayPal
+T00248,C0134,patricia davis,Blender,Appliances,6,408.68,Store-E,  Boston  ,MA,17-Feb-2024,Cash
+T00768,C0241,  barbara martinez  ,Notebook,Stationery,1,489.23,Store-A,Los Angeles,CA,,Cash
+T00903,C0081,richard miller,Blender,Appliances,9,419.84,Store-E,Chicago,IL,03/03/2024,PayPal
+T00307,C0212,,  Jeans  ,Apparel,5,160.68,Store-B,San Francisco,CA,07-May-2024,Debit Card
+T00107,C0279,RICHARD LOPEZ,Blender,Appliances,8,177.66,Store-D,Houston,TX,2024-03-10,Cash
+T00988,C0050,richard jones,Monitor,Electronics,1,183.36,Store-A,Phoenix,AZ,10-Dec-2024,Credit Card
+T00056,C0021,  DAVID ANDERSON  ,T-Shirt,Apparel,10,379.01,Store-D,  Chicago  ,IL,06/24/2024,Credit Card
+T00121,C0090,robert smith,Microwave,Appliances,3,263.02,Store-D,Chicago,IL,,PayPal
+T00801,C0085,elizabeth smith,Jeans,Apparel,2,274.28,Store-C,Los Angeles,CA,24-Jun-2024,Gift Card
+T00026,C0254,david martinez,Laptop,Electronics,8,385.4,Store-B,New York,NY,2024-01-25,PayPal
+T00073,C0224,JENNIFER JOHNSON,Jeans,Apparel,3,310.97,Store-E,  New York  ,NY,24-May-2024,Debit Card
+T00210,C0081,,T-Shirt,Apparel,9,308.39,Store-D,Phoenix,AZ,,Debit Card
+T00045,C0179,DAVID ANDERSON,Smartphone,Electronics,8,94.84,Store-C,San Francisco,CA,31-02-2024,Cash
+T00315,C0221,michael johnson,Notebook,Stationery,4,276.23,Store-D,Phoenix,AZ,06/18/2024,Debit Card
+T00867,C0095,william wilson,Pen Set,Stationery,6,57.91,Store-E,New York,NY,2024-02-21,PayPal
+T00654,C0018,robert rodriguez,Notebook,Stationery,1,167.58,Store-D,Dallas,TX,23-Dec-2024,Cash
+T00329,C0035,,  Desk  ,Furniture,3,10.24,Store-A,Boston,MA,15-Nov-2024,Debit Card
+T00926,C0008,william wilson,Notebook,Stationery,7,250.75,Store-A,Seattle,WA,03/03/2024,Debit Card
+T00352,C0177,   ,Microwave,Appliances,9,142.19,Store-E,Dallas,TX,16-Feb-2024,PayPal
+T00957,C0012,barbara martinez,Microwave,Appliances,6,85.69,Store-E,Los Angeles,CA,19-Dec-2024,Credit Card
+T00636,C0211,linda anderson,Notebook,Stationery,6,353.89,Store-A,Dallas,TX,not-a-date,Gift Card
+T00715,C0132,james jones,  Pen Set  ,Stationery,9,429.17,Store-E,Seattle,WA,2024-10-22,PayPal
+T00371,C0055,LINDA GARCIA,Office Chair,Furniture,-1,460.64,Store-C,Boston,MA,07/07/2024,PayPal
+T00686,C0297,mary williams,Smartphone,Electronics,9,222.82,Store-A,Dallas,TX,14-Jun-2024,Debit Card
+T00811,C0192,david brown,Jeans,Apparel,3,85.19,Store-D,  Boston  ,MA,not-a-date,Gift Card
+T00539,C0074,  SUSAN BROWN  ,Keyboard,Electronics,9,456.91,Store-A,Houston,TX,2024-07-12,Credit Card
+T00615,C0199,  BARBARA WILSON  ,Desk,Furniture,10,216.64,Store-C,New York,NY,,Debit Card
+T00465,C0047,elizabeth davis,Laptop,Electronics,7,127.19,Store-D,San Francisco,CA,26-Dec-2024,PayPal
+T00999,C0140,,Headphones,Electronics,6,393.87,Store-D,San Francisco,CA,not-a-date,Debit Card
+T00363,C0290,mary martinez,Sneakers,Apparel,4,-383.54,Store-C,San Francisco,CA,2024-08-23,Cash
+T00544,C0159,mary brown,Headphones,Electronics,6,-144.69,Store-B,Dallas,TX,08-Jan-2024,Credit Card
+T00618,C0026,JOHN BROWN,Microwave,Appliances,5,141.69,Store-A,Los Angeles,CA,,Credit Card
+T00061,C0098,william hernandez,T-Shirt,Apparel,4,54.18,Store-D,  Chicago  ,IL,2024-04-21,Credit Card
+T00842,C0261,susan smith,Keyboard,Electronics,5,390.26,Store-D,  Miami  ,FL,10-Oct-2024,Credit Card
+T00812,C0031,,Smartphone,Electronics,5,352.23,Store-A,  Chicago  ,IL,2024-11-09,Cash
+T00093,C0164,linda johnson,Blender,Appliances,3,228.76,Store-A,Seattle,WA,05/10/2024,Debit Card
+T00635,C0148,  LINDA JONES  ,Bookshelf,Furniture,8,199.14,Store-D,Houston,TX,2024-11-14,Debit Card
+T00382,C0025,susan anderson,Blender,Appliances,4,424.43,Store-E,Dallas,TX,2024-04-20,Gift Card
+T00507,C0054,mary miller,Headphones,Electronics,5,400.06,Store-A,Dallas,TX,not-a-date,Gift Card
+T00694,C0221,,Desk,Furniture,4,153.48,Store-A,Los Angeles,CA,08/25/2024,Gift Card
+T00875,C0285,patricia jones,Coffee Maker,Appliances,7,-285.74,Store-E,Boston,MA,not-a-date,Debit Card
+T00854,C0115,elizabeth martinez,Microwave,Appliances,2,439.73,Store-C,New York,NY,01/27/2024,Gift Card
+T00973,C0249,RICHARD JOHNSON,Coffee Maker,Appliances,2,168.51,Store-A,Phoenix,AZ,01-Jan-2024,Gift Card
+T00632,C0038,robert davis,Monitor,Electronics,4,166.92,Store-C,Dallas,TX,2024-01-14,Gift Card
+T00245,C0242,david smith,Jeans,Apparel,10,354.86,Store-D,  Dallas  ,TX,08-May-2024,Credit Card
+T00347,C0077,elizabeth brown,Pen Set,Stationery,7,127.09,Store-A,Seattle,WA,not-a-date,PayPal
+T00353,C0076,MARY JOHNSON,T-Shirt,Apparel,8,198.39,Store-B,Los Angeles,CA,01-Nov-2024,PayPal
+T00276,C0119,   ,Smartphone,Electronics,2,480.49,Store-B,Los Angeles,CA,11/08/2024,Gift Card
+T00266,C0176,patricia johnson,Laptop,Electronics,5,359.02,Store-D,San Francisco,CA,2024-08-23,Cash
+T00308,C0248,,Monitor,Electronics,4,224.67,Store-B,Dallas,TX,24-Aug-2024,Cash
+T00919,C0290,linda miller,Keyboard,Electronics,-1,248.59,Store-E,  Dallas  ,TX,,Credit Card
+T00529,C0298,susan davis,Monitor,Electronics,5,318.98,Store-D,Phoenix,AZ,,Debit Card
+T00515,C0264,   ,T-Shirt,Apparel,1,248.56,Store-D,  San Francisco  ,CA,08/01/2024,Cash
+T00111,C0170,william davis,Blender,Appliances,9,445.18,Store-D,Seattle,WA,2024-12-06,Cash
+T00737,C0224,susan smith,  Bookshelf  ,Furniture,9,115.86,Store-B,  Dallas  ,TX,2024-08-18,Cash
+T00579,C0057,MARY WILLIAMS,Desk,Furniture,3,475.99,Store-D,Los Angeles,CA,,Cash
+T00535,C0147,michael williams,Headphones,Electronics,3,170.75,Store-A,New York,NY,22-Aug-2024,Cash
+T00696,C0049,john johnson,Monitor,Electronics,6,257.23,Store-D,San Francisco,CA,11/18/2024,Debit Card
+T00534,C0057,barbara anderson,Jeans,Apparel,5,440.1,Store-C,San Francisco,CA,2024-10-11,Cash
+T00449,C0175,patricia hernandez,Bookshelf,Furniture,9,213.92,Store-D,Boston,MA,20-Aug-2024,Gift Card
+T00295,C0026,barbara smith,Monitor,Electronics,1,126.63,Store-D,Seattle,WA,25-May-2024,PayPal
+T00300,C0153,james williams,Coffee Maker,Appliances,4,-78.39,Store-A,  Miami  ,FL,07/06/2024,Cash
+T00825,C0106,  richard miller  ,Headphones,Electronics,8,444.62,Store-D,Phoenix,AZ,11-Sep-2024,Credit Card
+T00759,C0205,linda miller,  Keyboard  ,Electronics,7,211.77,Store-E,Dallas,TX,04/23/2024,Gift Card
+T00996,C0178,mary miller,Jeans,Apparel,3,171.57,Store-A,  Phoenix  ,AZ,11/14/2024,Debit Card
+T00750,C0140,robert brown,Bookshelf,Furniture,7,356.54,Store-A,Miami,FL,13-Jul-2024,Debit Card
+T00665,C0001,RICHARD GARCIA,Keyboard,Electronics,1,158.09,Store-B,San Francisco,CA,2024-05-10,Debit Card
+T00571,C0216,  susan hernandez  ,Desk,Furniture,9,305.91,Store-D,Boston,MA,06/07/2024,Credit Card
+T00291,C0061,elizabeth williams,Blender,Appliances,7,488.01,Store-B,Boston,MA,,PayPal
+T00775,C0154,jennifer lopez,T-Shirt,Apparel,2,364.94,Store-C,Miami,FL,12/07/2024,Gift Card
+T00138,C0289,robert anderson,Jeans,Apparel,8,392.08,Store-E,Dallas,TX,2024/13/40,PayPal
+T00410,C0245,JAMES SMITH,Office Chair,Furniture,10,338.34,Store-D,Chicago,IL,,Gift Card
+T00421,C0078,,Microwave,Appliances,3,199.67,Store-A,Phoenix,AZ,26-Dec-2024,PayPal
+T00742,C0015,  william smith  ,Smartphone,Electronics,,88.41,Store-E,Boston,MA,02/06/2024,Gift Card
+T00797,C0145,david johnson,Pen Set,Stationery,7,11.57,Store-B,Phoenix,AZ,22-Jan-2024,Debit Card
+T00287,C0185,mary miller,Office Chair,Furniture,10,235.16,Store-A,New York,NY,11/13/2024,PayPal
+T00592,C0216,  michael davis  ,  Notebook  ,Stationery,6,216.7,Store-B,Dallas,TX,05/26/2024,Gift Card
+T00848,C0206,jennifer rodriguez,Bookshelf,Furniture,-3,348.98,Store-B,Houston,TX,22-May-2024,Debit Card
+T00030,C0015,patricia davis,T-Shirt,Apparel,7,368.64,Store-D,Houston,TX,2024-08-05,PayPal
+T00261,C0183,,Bookshelf,Furniture,3,420.07,Store-C,Houston,TX,28-Aug-2024,Gift Card
+T00079,C0270,susan williams,  Blender  ,Appliances,2,191.46,Store-D,Phoenix,AZ,12-Jan-2024,Debit Card
+T00216,C0176,barbara wilson,Jeans,Apparel,6,195.41,Store-D,Miami,FL,14-Mar-2024,Gift Card
+T00789,C0203,jennifer garcia,  Smartphone  ,Electronics,4,477.44,Store-C,New York,NY,not-a-date,Credit Card
+T00166,C0158,jennifer smith,  Laptop  ,Electronics,-5,420.59,Store-E,Phoenix,AZ,2024-07-16,Debit Card
+T00249,C0174,michael martinez,Monitor,Electronics,9,289.57,Store-D,Boston,MA,2024-10-28,PayPal
+T00786,C0018,michael williams,Pen Set,Stationery,7,316.3,Store-C,Dallas,TX,2024-10-02,Debit Card
+T00522,C0007,JENNIFER GARCIA,Blender,Appliances,10,96.5,Store-B,Seattle,WA,26-Dec-2024,Gift Card
+T00585,C0248,william wilson,  Coffee Maker  ,Appliances,8,-179.55,Store-E,Seattle,WA,2024/13/40,Debit Card
+T00335,C0197,,Microwave,Appliances,5,92.43,Store-C,Los Angeles,CA,21-Feb-2024,PayPal
+T00598,C0235,james garcia,Jeans,Apparel,1,447.14,Store-B,New York,NY,07-Sep-2024,Gift Card
+T00927,C0230,jennifer smith,Bookshelf,Furniture,3,199.71,Store-C,Dallas,TX,2024-03-24,Gift Card
+T00066,C0243,jennifer hernandez,  Notebook  ,Stationery,8,366.16,Store-A,  Chicago  ,IL,24-Feb-2024,Debit Card
+T00366,C0287,JOHN RODRIGUEZ,Blender,Appliances,7,455.84,Store-E,Dallas,TX,2024-12-18,PayPal
+T00978,C0133,susan williams,  Notebook  ,Stationery,9,57.32,Store-E,New York,NY,08-Feb-2024,Gift Card
+T00255,C0222,mary lopez,Jeans,Apparel,10,290.07,Store-B,  Houston  ,TX,not-a-date,Debit Card
+T00709,C0107,,Laptop,Electronics,8,474.27,Store-D,San Francisco,CA,not-a-date,Credit Card
+T00820,C0097,SUSAN RODRIGUEZ,Notebook,Stationery,5,130.01,Store-C,Boston,MA,18-Aug-2024,Gift Card
+T00222,C0270,  william garcia  ,Keyboard,Electronics,10,154.07,Store-B,Dallas,TX,31-02-2024,Credit Card
+T00236,C0115,  david anderson  ,Coffee Maker,Appliances,10,328.57,Store-C,Houston,TX,not-a-date,Gift Card
+T00495,C0245,mary jones,Blender,Appliances,1,157.9,Store-B,San Francisco,CA,2024-12-13,Cash
+T00523,C0098,DAVID LOPEZ,T-Shirt,Apparel,4,48.18,Store-D,Chicago,IL,18-Feb-2024,Cash
+T00297,C0064,david lopez,  Notebook  ,Stationery,4,49.64,Store-D,Miami,FL,2024/13/40,PayPal
+T00581,C0295,  mary brown  ,Coffee Maker,Appliances,9,342.17,Store-A,Boston,MA,31-02-2024,PayPal
+T00959,C0210,susan hernandez,Monitor,Electronics,3,62.2,Store-B,  San Francisco  ,CA,2024-10-25,Credit Card
+T00250,C0265,patricia wilson,Monitor,Electronics,,497.13,Store-C,Houston,TX,13-Feb-2024,Credit Card
+T00600,C0207,jennifer martinez,  Office Chair  ,Furniture,9,265.09,Store-A,Miami,FL,2024-03-08,Credit Card
+T00448,C0176,  william wilson  ,Keyboard,Electronics,9,378.41,Store-A,Houston,TX,11/22/2024,Credit Card
+T00072,C0161,   ,T-Shirt,Apparel,1,232.58,Store-E,Los Angeles,CA,14-Nov-2024,Credit Card
+T00095,C0067,susan wilson,Headphones,Electronics,2,341.65,Store-A,San Francisco,CA,05-Sep-2024,Debit Card
+T00034,C0216,jennifer johnson,Blender,Appliances,10,176.87,Store-A,Miami,FL,2024/13/40,PayPal
+T00260,C0043,james smith,  Headphones  ,Electronics,2,468.71,Store-E,Chicago,IL,13-Nov-2024,Debit Card
+T00205,C0046,BARBARA DAVIS,Desk,Furniture,5,276.33,Store-E,Dallas,TX,2024-03-03,Credit Card
+T00814,C0135,susan hernandez,Pen Set,Stationery,2,127.3,Store-D,  Boston  ,MA,not-a-date,Debit Card
+T00799,C0150,michael garcia,  T-Shirt  ,Apparel,6,176.66,Store-D,Boston,MA,not-a-date,Gift Card
+T00356,C0106,elizabeth williams,Blender,Appliances,3,62.87,Store-A,San Francisco,CA,05-Jun-2024,PayPal
+T00078,C0198,jennifer johnson,T-Shirt,Apparel,6,30.92,Store-E,Houston,TX,06/03/2024,Cash
+T00085,C0235,  robert johnson  ,  Desk  ,Furniture,10,60.04,Store-D,San Francisco,CA,01/21/2024,Debit Card
+T00334,C0171,mary martinez,Jeans,Apparel,1,346.18,Store-D,  Los Angeles  ,CA,03-Nov-2024,Gift Card
+T00083,C0014,patricia anderson,Headphones,Electronics,9,221.55,Store-D,San Francisco,CA,2024-04-13,Cash
+T00434,C0122,  susan johnson  ,Blender,Appliances,3,165.49,Store-E,Phoenix,AZ,2024-02-09,Cash
+T00658,C0175,james jones,Smartphone,Electronics,9,319.47,Store-A,Houston,TX,2024-08-03,Credit Card
+T00458,C0141,jennifer brown,Headphones,Electronics,2,183.32,Store-E,Houston,TX,24-Dec-2024,Credit Card
+T00514,C0030,james davis,Laptop,Electronics,5,479.77,Store-E,Miami,FL,2024-05-12,Credit Card
+T00614,C0157,JOHN HERNANDEZ,  Jeans  ,Apparel,-4,26.99,Store-C,Seattle,WA,25-Oct-2024,Cash
+T00479,C0154,james wilson,Notebook,Stationery,7,410.7,Store-B,Phoenix,AZ,31-02-2024,Cash
+T00324,C0043,richard lopez,  Coffee Maker  ,Appliances,10,30.55,Store-A,New York,NY,05/09/2024,Gift Card
+T00006,C0082,RICHARD SMITH,Sneakers,Apparel,4,73.47,Store-D,Miami,FL,,Gift Card
+T00463,C0266,,  Blender  ,Appliances,9,,Store-C,Chicago,IL,07/13/2024,Credit Card
+T00105,C0242,michael lopez,Smartphone,Electronics,2,223.31,Store-A,Miami,FL,07-Sep-2024,PayPal
+T00098,C0226,,Blender,Appliances,7,41.12,Store-D,Houston,TX,05-Oct-2024,Cash
+T00310,C0273,patricia garcia,Notebook,Stationery,5,-380.45,Store-D,New York,NY,05/05/2024,Cash
+T00425,C0146,william anderson,Microwave,Appliances,10,447.7,Store-E,Chicago,IL,12/13/2024,Credit Card
+T00412,C0231,barbara davis,Blender,Appliances,7,-87.22,Store-B,Seattle,WA,02-Jul-2024,Credit Card
+T00940,C0269,ELIZABETH RODRIGUEZ,Monitor,Electronics,2,-180.16,Store-A,Houston,TX,not-a-date,Cash
+T00282,C0295,david lopez,Smartphone,Electronics,3,350.4,Store-B,Dallas,TX,07/05/2024,Cash
+T00267,C0007,patricia anderson,  Headphones  ,Electronics,,40.34,Store-B,San Francisco,CA,2024-08-08,Debit Card
+T00482,C0076,  barbara hernandez  ,Jeans,Apparel,4,461.13,Store-D,Phoenix,AZ,03/09/2024,Gift Card
+T00680,C0206,john wilson,Monitor,Electronics,4,287.52,Store-C,Los Angeles,CA,20-Jul-2024,Cash
+T00596,C0064,susan martinez,Monitor,Electronics,3,421.65,Store-A,Houston,TX,12/22/2024,Debit Card
+T00990,C0168,william anderson,Notebook,Stationery,5,,Store-D,Boston,MA,2024/13/40,Gift Card
+T00930,C0183,richard smith,Headphones,Electronics,8,256.23,Store-B,Los Angeles,CA,31-02-2024,Debit Card
+T00849,C0038,JOHN JOHNSON,Bookshelf,Furniture,3,-34.08,Store-C,Seattle,WA,31-02-2024,PayPal
+T00119,C0009,richard hernandez,Notebook,Stationery,4,363.89,Store-A,  Dallas  ,TX,2024-01-15,Debit Card
+T00713,C0157,mary wilson,Office Chair,Furniture,3,406.11,Store-C,San Francisco,CA,20-May-2024,Credit Card
+T00251,C0124,DAVID BROWN,Office Chair,Furniture,4,138.19,Store-B,Seattle,WA,27-Apr-2024,Debit Card
+T00669,C0239,john miller,Keyboard,Electronics,8,-479.46,Store-C,Houston,TX,not-a-date,Debit Card
+T00553,C0232,   ,Coffee Maker,Appliances,2,140.58,Store-E,Houston,TX,2024-05-06,Credit Card
+T00381,C0051,jennifer miller,Notebook,Stationery,7,349.5,Store-A,Phoenix,AZ,,Debit Card
+T00010,C0037,elizabeth rodriguez,T-Shirt,Apparel,8,116.23,Store-A,Seattle,WA,28-Jan-2024,Credit Card
+T00372,C0253,ROBERT RODRIGUEZ,  Monitor  ,Electronics,2,250.43,Store-C,Dallas,TX,2024/13/40,Gift Card
+T00197,C0114,john hernandez,Office Chair,Furniture,3,363.97,Store-C,Houston,TX,12-Jun-2024,Gift Card
+T00644,C0173,james wilson,Keyboard,Electronics,8,420.63,Store-A,Phoenix,AZ,not-a-date,Cash
+T00082,C0027,patricia wilson,Notebook,Stationery,7,212.24,Store-C,Seattle,WA,2024-02-23,Cash
+T00433,C0158,   ,Monitor,Electronics,5,131.5,Store-B,  Los Angeles  ,CA,2024-06-06,Credit Card
+T00528,C0006,robert garcia,T-Shirt,Apparel,9,71.14,Store-B,Dallas,TX,06-May-2024,Credit Card
+T00757,C0252,elizabeth miller,Headphones,Electronics,8,324.17,Store-C,New York,NY,2024/13/40,PayPal
+T00240,C0050,WILLIAM HERNANDEZ,Headphones,Electronics,3,105.16,Store-E,Chicago,IL,2024-09-17,Credit Card
+T00704,C0263,   ,Sneakers,Apparel,8,416.68,Store-E,Phoenix,AZ,17-Jan-2024,Gift Card
+T00212,C0106,elizabeth hernandez,Jeans,Apparel,-5,-49.99,Store-D,Phoenix,AZ,2024-06-27,Debit Card
+T00763,C0299,susan johnson,Headphones,Electronics,6,79.55,Store-D,Dallas,TX,06-Dec-2024,Cash
+T00414,C0083,david garcia,Headphones,Electronics,7,62.89,Store-B,Houston,TX,08/08/2024,Gift Card
+T00514,C0030,james davis,Laptop,Electronics,5,479.77,Store-E,Miami,FL,2024-05-12,Credit Card
+T00228,C0192,WILLIAM JONES,Laptop,Electronics,4,198.54,Store-A,Seattle,WA,2024-09-05,Credit Card
+T00910,C0053,david martinez,Notebook,Stationery,5,392.85,Store-E,Los Angeles,CA,10/20/2024,Debit Card
+T00426,C0067,  michael johnson  ,Microwave,Appliances,6,77.54,Store-D,  Boston  ,MA,31-02-2024,Cash
+T00845,C0043,ELIZABETH MILLER,Sneakers,Apparel,10,171.38,Store-A,Chicago,IL,2024-07-16,Debit Card
+T00178,C0291,elizabeth miller,  Office Chair  ,Furniture,5,365.77,Store-E,Phoenix,AZ,2024-10-08,PayPal
+T00993,C0013,ELIZABETH SMITH,Microwave,Appliances,3,291.74,Store-E,Chicago,IL,10-Mar-2024,Debit Card
+T00450,C0115,JAMES DAVIS,Microwave,Appliances,6,229.88,Store-D,Miami,FL,16-Apr-2024,PayPal
+T00526,C0263,john martinez,Notebook,Stationery,7,139.39,Store-E,Boston,MA,10-Apr-2024,Gift Card
+T00527,C0128,robert williams,Monitor,Electronics,9,24.35,Store-B,San Francisco,CA,21-Jan-2024,Gift Card
+T00537,C0126,michael martinez,Keyboard,Electronics,6,214.8,Store-E,San Francisco,CA,09/16/2024,PayPal
+T00424,C0182,james anderson,  Coffee Maker  ,Appliances,5,493.54,Store-A,Chicago,IL,2024-10-24,PayPal
+T00008,C0186,JAMES MARTINEZ,Desk,Furniture,3,390.42,Store-C,San Francisco,CA,2024-04-19,Credit Card
+T00156,C0211,jennifer lopez,Keyboard,Electronics,,307.11,Store-D,San Francisco,CA,02/04/2024,Credit Card
+T00577,C0007,MARY JOHNSON,T-Shirt,Apparel,4,368.96,Store-D,Boston,MA,2024-04-16,Cash
+T00885,C0093,BARBARA LOPEZ,Bookshelf,Furniture,2,200.33,Store-B,Boston,MA,2024-04-02,Debit Card
+T00330,C0062,susan brown,  Blender  ,Appliances,1,33.16,Store-E,  Houston  ,TX,11/25/2024,Credit Card
+T00532,C0044,mary rodriguez,Bookshelf,Furniture,10,-483.35,Store-D,Los Angeles,CA,08/27/2024,Cash
+T00823,C0083,susan miller,  T-Shirt  ,Apparel,9,382.36,Store-E,Chicago,IL,not-a-date,Credit Card
+T00826,C0207,elizabeth anderson,Pen Set,Stationery,8,189.62,Store-C,Boston,MA,08-May-2024,Debit Card
+T00604,C0225,elizabeth rodriguez,Office Chair,Furniture,4,239.5,Store-D,Boston,MA,10/03/2024,Gift Card
+T00829,C0131,   ,Office Chair,Furniture,9,,Store-C,  Los Angeles  ,CA,07/09/2024,Debit Card
+T00616,C0152,robert johnson,Jeans,Apparel,4,12.52,Store-D,  Seattle  ,WA,12-May-2024,Cash
+T00992,C0117,linda johnson,Pen Set,Stationery,7,27.02,Store-E,Dallas,TX,2024/13/40,PayPal
+T00605,C0129,james brown,Blender,Appliances,4,,Store-C,  Los Angeles  ,CA,2024-03-10,Gift Card
+T00478,C0140,robert martinez,Notebook,Stationery,4,92.34,Store-D,  Houston  ,TX,2024/13/40,PayPal
+T00809,C0060,barbara davis,  Smartphone  ,Electronics,6,293.87,Store-B,  Houston  ,TX,2024-10-19,PayPal
+T00621,C0109,,Laptop,Electronics,5,456.38,Store-E,San Francisco,CA,17-Dec-2024,Debit Card
+T00753,C0074,patricia miller,Monitor,Electronics,-4,382.46,Store-A,Chicago,IL,09/25/2024,Debit Card
+T00905,C0099,michael wilson,Pen Set,Stationery,1,52.51,Store-A,Phoenix,AZ,31-02-2024,Gift Card
+T00164,C0062,jennifer jones,Smartphone,Electronics,7,127.89,Store-A,Boston,MA,not-a-date,PayPal
+T00229,C0263,barbara lopez,  Laptop  ,Electronics,9,47.14,Store-B,Miami,FL,2024-05-07,Debit Card
+T00865,C0026,ELIZABETH BROWN,Monitor,Electronics,5,162.56,Store-E,Dallas,TX,26-Feb-2024,Gift Card
+T00979,C0261,william rodriguez,  Notebook  ,Stationery,2,481.45,Store-A,San Francisco,CA,09-Jul-2024,Gift Card
+T00213,C0002,  linda johnson  ,Notebook,Stationery,10,359.75,Store-C,Dallas,TX,2024-06-23,Credit Card
+T00080,C0277,robert anderson,Desk,Furniture,8,499.99,Store-E,  Dallas  ,TX,06/25/2024,Gift Card
+T00149,C0106,michael williams,Monitor,Electronics,10,431.22,Store-E,Chicago,IL,05/20/2024,Cash
+T00303,C0013,BARBARA JONES,Pen Set,Stationery,8,94.05,Store-A,Boston,MA,31-02-2024,Credit Card
+T00389,C0058,elizabeth smith,Desk,Furniture,4,222.54,Store-D,San Francisco,CA,04/09/2024,Cash
+T00519,C0135,william williams,Pen Set,Stationery,2,127.63,Store-B,Houston,TX,not-a-date,Gift Card
+T00542,C0081,william jones,Jeans,Apparel,8,415.61,Store-A,Phoenix,AZ,03/24/2024,PayPal
+T00890,C0134,,Jeans,Apparel,-4,26.85,Store-D,Seattle,WA,03-Jun-2024,Gift Card
+T00044,C0047,michael lopez,Blender,Appliances,9,221.69,Store-E,Phoenix,AZ,25-Jan-2024,Gift Card
+T00391,C0083,susan wilson,Bookshelf,Furniture,7,459.37,Store-C,Seattle,WA,2024-11-14,Cash
+T00134,C0053,james jones,  Coffee Maker  ,Appliances,3,161.76,Store-B,San Francisco,CA,not-a-date,Credit Card
+T00716,C0145,david johnson,Pen Set,Stationery,4,403.7,Store-A,Miami,FL,06-May-2024,Cash
+T00312,C0229,john lopez,Laptop,Electronics,1,31.63,Store-C,Seattle,WA,2024-04-23,PayPal
+T00491,C0015,  barbara johnson  ,Monitor,Electronics,4,89.36,Store-C,Seattle,WA,08-May-2024,PayPal
+T01000,C0198,linda garcia,Monitor,Electronics,,118.26,Store-E,  San Francisco  ,CA,09/12/2024,Cash
+T00697,C0080,david jones,Monitor,Electronics,9,384.38,Store-B,Chicago,IL,03/28/2024,Gift Card
+T00837,C0260,LINDA JOHNSON,Blender,Appliances,9,467.32,Store-A,  Dallas  ,TX,18-Dec-2024,Credit Card
+T00001,C0048,WILLIAM JOHNSON,Monitor,Electronics,4,369.55,Store-E,New York,NY,2024/13/40,PayPal
+T00494,C0075,michael smith,Sneakers,Apparel,3,302.8,Store-C,Dallas,TX,2024/13/40,Gift Card
+T00383,C0259,  jennifer wilson  ,Monitor,Electronics,2,267.88,Store-D,Miami,FL,31-02-2024,Cash
+T00317,C0106,robert miller,Desk,Furniture,1,332.14,Store-C,San Francisco,CA,,Credit Card
+T00766,C0101,john johnson,Headphones,Electronics,,153.55,Store-C,Dallas,TX,not-a-date,Gift Card
+T00584,C0076,robert anderson,Laptop,Electronics,8,410.37,Store-A,Seattle,WA,31-02-2024,Cash
+T00866,C0171,   ,Blender,Appliances,1,439.59,Store-A,  Los Angeles  ,CA,2024-02-19,Credit Card
+T00568,C0140,linda miller,Jeans,Apparel,10,398.08,Store-E,  Los Angeles  ,CA,07/14/2024,Gift Card
+T00991,C0161,susan johnson,Jeans,Apparel,5,193.68,Store-A,  Miami  ,FL,10/05/2024,Credit Card
+T00429,C0023,   ,Blender,Appliances,8,-276.03,Store-E,Chicago,IL,31-02-2024,Gift Card
+T00173,C0290,jennifer davis,Desk,Furniture,9,494.75,Store-D,Boston,MA,01/11/2024,Credit Card
+T00126,C0251,william hernandez,Sneakers,Apparel,6,287.05,Store-D,Houston,TX,26-Dec-2024,Debit Card
+T00454,C0144,john garcia,Sneakers,Apparel,10,427.95,Store-E,Chicago,IL,2024-08-07,PayPal
+T00483,C0217,ELIZABETH JOHNSON,Office Chair,Furniture,2,458.86,Store-D,New York,NY,,PayPal
+T00589,C0288,richard anderson,Blender,Appliances,1,-73.17,Store-A,New York,NY,03/24/2024,PayPal
+T00137,C0070,linda garcia,Blender,Appliances,6,193.05,Store-E,New York,NY,16-Apr-2024,Debit Card
+T00091,C0188,  RICHARD DAVIS  ,Jeans,Apparel,3,75.68,Store-E,  Dallas  ,TX,,Cash
+T00997,C0069,linda lopez,Monitor,Electronics,3,400.1,Store-E,  San Francisco  ,CA,2024-01-04,Debit Card
+T00182,C0145,william lopez,Sneakers,Apparel,,487.33,Store-A,  San Francisco  ,CA,2024/13/40,Credit Card
+T00364,C0183,  jennifer williams  ,  Laptop  ,Electronics,1,233.22,Store-C,Houston,TX,02/17/2024,Debit Card
+T00275,C0185,susan johnson,Bookshelf,Furniture,1,108.33,Store-D,Miami,FL,02-Dec-2024,Gift Card
+T00950,C0290,linda wilson,Office Chair,Furniture,8,231.3,Store-B,Seattle,WA,01/11/2024,Debit Card
+T00070,C0111,michael davis,Headphones,Electronics,10,-45.38,Store-A,New York,NY,,Credit Card
+T00292,C0119,elizabeth jones,Coffee Maker,Appliances,2,17.97,Store-A,San Francisco,CA,2024/13/40,Gift Card
+T00132,C0041,barbara williams,Office Chair,Furniture,7,272.58,Store-C,  Miami  ,FL,2024-07-08,Cash
+T00301,C0282,jennifer miller,  Office Chair  ,Furniture,6,51.1,Store-D,  Seattle  ,WA,28-Dec-2024,Cash
+T00508,C0163,,T-Shirt,Apparel,9,54.04,Store-D,Miami,FL,31-02-2024,Gift Card
+T00327,C0135,patricia miller,  Office Chair  ,Furniture,5,474.38,Store-D,  Seattle  ,WA,13-Aug-2024,Gift Card
+T00145,C0192,JENNIFER JOHNSON,T-Shirt,Apparel,5,297.13,Store-E,Seattle,WA,31-02-2024,Debit Card
+T00486,C0032,LINDA DAVIS,Headphones,Electronics,2,174.37,Store-A,Houston,TX,01/04/2024,Gift Card
+T00844,C0190,,  Smartphone  ,Electronics,7,239.22,Store-B,Phoenix,AZ,08/13/2024,PayPal
+T00850,C0034,JAMES GARCIA,  Monitor  ,Electronics,5,108.84,Store-C,Boston,MA,,PayPal
+T00136,C0129,MICHAEL JONES,Coffee Maker,Appliances,3,,Store-D,Houston,TX,2024-04-15,Debit Card
+T00468,C0043,david lopez,Jeans,Apparel,1,356.0,Store-B,Chicago,IL,,Debit Card
+T00165,C0189,richard jones,Blender,Appliances,9,187.62,Store-D,Houston,TX,04/24/2024,Debit Card
+T00029,C0216,william davis,Bookshelf,Furniture,4,,Store-E,Phoenix,AZ,31-02-2024,Credit Card
+T00599,C0143,jennifer davis,Jeans,Apparel,,179.17,Store-C,Boston,MA,31-02-2024,PayPal
+T00194,C0288,william hernandez,Coffee Maker,Appliances,9,201.59,Store-E,Chicago,IL,not-a-date,Cash
+T00446,C0052,james davis,Jeans,Apparel,7,301.79,Store-A,Phoenix,AZ,06/19/2024,Credit Card
+T00679,C0012,jennifer martinez,Blender,Appliances,8,-314.31,Store-C,Dallas,TX,2024/13/40,PayPal
+T00585,C0248,william wilson,  Coffee Maker  ,Appliances,8,-179.55,Store-E,Seattle,WA,2024/13/40,Debit Card
+T00170,C0072,barbara rodriguez,  Smartphone  ,Electronics,3,-205.17,Store-A,Houston,TX,04/05/2024,PayPal
+T00536,C0035,linda lopez,  Headphones  ,Electronics,3,77.56,Store-D,New York,NY,2024-05-05,Cash
+T00141,C0044,jennifer smith,  Bookshelf  ,Furniture,8,296.35,Store-B,Seattle,WA,06/15/2024,Gift Card
+T00174,C0274,john johnson,Coffee Maker,Appliances,8,384.59,Store-A,New York,NY,,Debit Card
+T00007,C0135,ROBERT MILLER,Laptop,Electronics,9,385.46,Store-B,Los Angeles,CA,28-Feb-2024,Gift Card
+T00683,C0083,william rodriguez,Pen Set,Stationery,1,442.34,Store-B,Los Angeles,CA,07-Dec-2024,Debit Card
+T00530,C0159,linda lopez,Pen Set,Stationery,8,431.86,Store-B,Los Angeles,CA,11/20/2024,Credit Card
+T00693,C0164,linda johnson,Keyboard,Electronics,4,294.91,Store-A,Boston,MA,2024-02-15,PayPal
+T00074,C0076,richard garcia,Microwave,Appliances,,267.65,Store-B,San Francisco,CA,03/20/2024,Credit Card
+T00899,C0124,  mary rodriguez  ,Monitor,Electronics,10,235.89,Store-B,Los Angeles,CA,13-Mar-2024,Debit Card
+T00281,C0062,jennifer garcia,Blender,Appliances,10,391.16,Store-B,New York,NY,not-a-date,Cash
+T00239,C0094,elizabeth williams,Headphones,Electronics,8,89.43,Store-E,Chicago,IL,22-Dec-2024,PayPal
+T00146,C0184,JENNIFER ANDERSON,Pen Set,Stationery,3,247.37,Store-D,  Boston  ,MA,31-02-2024,PayPal
+T00906,C0131,patricia johnson,Headphones,Electronics,8,,Store-C,  New York  ,NY,07/17/2024,PayPal
+T00235,C0199,david brown,T-Shirt,Apparel,8,135.86,Store-D,New York,NY,21-Jan-2024,Credit Card
+T00221,C0067,michael smith,Blender,Appliances,2,91.03,Store-C,  Seattle  ,WA,08/23/2024,Credit Card
+T00215,C0261,william miller,Notebook,Stationery,3,7.15,Store-B,Miami,FL,03/24/2024,Credit Card
+T00963,C0073,richard johnson,Desk,Furniture,3,293.81,Store-D,Miami,FL,11-Sep-2024,PayPal
+T00133,C0195,william miller,  Jeans  ,Apparel,-3,228.02,Store-E,Dallas,TX,2024-04-23,Credit Card
+T00902,C0037,JENNIFER WILLIAMS,Monitor,Electronics,10,198.92,Store-E,Phoenix,AZ,2024-10-10,Gift Card
+T00617,C0184,  JAMES DAVIS  ,Laptop,Electronics,6,424.56,Store-E,Los Angeles,CA,2024-01-19,Cash
+T00846,C0045,david anderson,  Smartphone  ,Electronics,1,491.93,Store-C,New York,NY,2024-01-19,Credit Card
+T00423,C0048,john rodriguez,Desk,Furniture,9,363.92,Store-C,Houston,TX,2024-11-06,Credit Card
+T00186,C0076,michael johnson,Notebook,Stationery,3,405.19,Store-C,San Francisco,CA,2024-12-26,Credit Card
+T00042,C0148,BARBARA MARTINEZ,Coffee Maker,Appliances,3,82.48,Store-D,  Los Angeles  ,CA,04/09/2024,PayPal
+T00651,C0027,  LINDA ANDERSON  ,  Laptop  ,Electronics,2,309.39,Store-D,Chicago,IL,11-Aug-2024,Gift Card
+T00109,C0245,michael hernandez,Microwave,Appliances,3,-277.42,Store-C,Seattle,WA,2024-11-02,Gift Card
+T00717,C0018,JENNIFER MILLER,Notebook,Stationery,10,137.03,Store-D,Miami,FL,2024-04-06,Debit Card
+T00057,C0085,jennifer rodriguez,Blender,Appliances,3,394.32,Store-D,Dallas,TX,24-May-2024,Credit Card
+T00708,C0107,jennifer anderson,Monitor,Electronics,1,272.34,Store-B,New York,NY,05/08/2024,Cash
+T00661,C0258,david wilson,Jeans,Apparel,4,219.76,Store-C,  San Francisco  ,CA,04/09/2024,PayPal
+T00994,C0211,susan rodriguez,  Smartphone  ,Electronics,7,140.62,Store-D,Houston,TX,27-Jan-2024,Cash
+T00914,C0075,WILLIAM DAVIS,Jeans,Apparel,7,462.11,Store-E,Miami,FL,2024-06-25,Cash
+T00436,C0149,  william davis  ,Desk,Furniture,3,271.08,Store-B,  San Francisco  ,CA,09-Aug-2024,PayPal
+T00025,C0172,barbara williams,  Microwave  ,Appliances,4,397.9,Store-B,Seattle,WA,04/26/2024,Debit Card
+T00480,C0257,PATRICIA WILLIAMS,Notebook,Stationery,10,169.95,Store-C,Houston,TX,13-Jul-2024,PayPal
+T00583,C0091,james hernandez,Office Chair,Furniture,3,450.44,Store-A,Dallas,TX,20-Jan-2024,PayPal
+T00627,C0261,richard davis,  Headphones  ,Electronics,7,371.65,Store-A,Dallas,TX,31-02-2024,Cash
+T00671,C0173,MICHAEL ANDERSON,Microwave,Appliances,2,490.46,Store-E,Boston,MA,31-02-2024,Credit Card
+T00892,C0009,william davis,Smartphone,Electronics,,208.04,Store-E,Seattle,WA,02-Feb-2024,Credit Card
+T00984,C0220,michael rodriguez,  Blender  ,Appliances,7,145.1,Store-D,New York,NY,not-a-date,Debit Card
+T00339,C0024,john garcia,Desk,Furniture,7,488.05,Store-C,  Phoenix  ,AZ,2024/13/40,Cash
+T00052,C0052,BARBARA JOHNSON,Smartphone,Electronics,,460.86,Store-C,Miami,FL,2024-01-11,Cash
+T00384,C0240,linda brown,Notebook,Stationery,1,260.53,Store-E,Boston,MA,2024-07-19,Gift Card
+T00550,C0082,james williams,Smartphone,Electronics,1,126.18,Store-A,Miami,FL,2024-08-22,Cash
+T00939,C0122,linda lopez,Microwave,Appliances,3,443.62,Store-D,Chicago,IL,01-Jan-2024,Debit Card
+T00674,C0041,david wilson,Notebook,Stationery,,77.64,Store-C,New York,NY,06-Jan-2024,Credit Card
+T00982,C0137,david anderson,  Sneakers  ,Apparel,3,377.32,Store-C,Boston,MA,2024-02-09,Gift Card
+T00265,C0232,john williams,Coffee Maker,Appliances,9,209.39,Store-E,Houston,TX,06/01/2024,Credit Card
+T00573,C0163,susan wilson,Smartphone,Electronics,1,13.05,Store-D,  Boston  ,MA,2024-06-16,PayPal
+T00756,C0030,,T-Shirt,Apparel,2,7.92,Store-E,  New York  ,NY,2024-04-25,Gift Card
+T00951,C0300,mary lopez,  Keyboard  ,Electronics,10,208.91,Store-C,Miami,FL,09/05/2024,Debit Card
+T00445,C0029,  richard williams  ,Monitor,Electronics,1,445.59,Store-D,  Los Angeles  ,CA,2024-11-02,Cash
+T00396,C0254,susan anderson,Sneakers,Apparel,8,358.21,Store-D,Seattle,WA,07-Oct-2024,Debit Card
+T00552,C0186,elizabeth wilson,Notebook,Stationery,8,110.67,Store-D,New York,NY,2024-04-28,PayPal
+T00177,C0250,john lopez,T-Shirt,Apparel,7,171.6,Store-B,Los Angeles,CA,23-Sep-2024,Debit Card
+T00019,C0299,barbara williams,Office Chair,Furniture,7,60.38,Store-D,  Seattle  ,WA,2024-05-12,Cash
+T00761,C0089,linda smith,Desk,Furniture,3,468.88,Store-E,Dallas,TX,11/13/2024,Debit Card
+T00533,C0053,  james anderson  ,Microwave,Appliances,1,137.39,Store-D,  Seattle  ,WA,04/01/2024,PayPal
+T00606,C0135,mary martinez,Bookshelf,Furniture,9,311.23,Store-A,Boston,MA,07-May-2024,Credit Card
+T00619,C0121,SUSAN GARCIA,Bookshelf,Furniture,5,12.98,Store-A,New York,NY,2024-02-17,Debit Card
+T00368,C0058,   ,  Keyboard  ,Electronics,5,69.46,Store-D,San Francisco,CA,2024-01-07,Credit Card
+T00084,C0072,john smith,Bookshelf,Furniture,2,326.73,Store-D,New York,NY,2024-01-03,Cash
+T00062,C0076,elizabeth brown,Microwave,Appliances,10,415.76,Store-E,  Chicago  ,IL,05-Mar-2024,Debit Card
+T00500,C0261,  mary johnson  ,Headphones,Electronics,7,328.33,Store-E,Seattle,WA,16-Oct-2024,Credit Card
+T00273,C0145,william hernandez,T-Shirt,Apparel,2,271.78,Store-C,  Miami  ,FL,2024-09-22,Credit Card
+T00286,C0073,william wilson,Blender,Appliances,6,271.31,Store-A,Seattle,WA,2024-11-17,Cash
+T00361,C0140,ELIZABETH WILSON,Headphones,Electronics,8,265.02,Store-E,San Francisco,CA,10/25/2024,Debit Card
+T00355,C0025,patricia davis,  Notebook  ,Stationery,3,156.72,Store-C,Seattle,WA,03/20/2024,Gift Card
+T00939,C0122,linda lopez,Microwave,Appliances,3,443.62,Store-D,Chicago,IL,01-Jan-2024,Debit Card
+T00279,C0142,jennifer smith,Laptop,Electronics,5,-492.28,Store-E,Boston,MA,2024-10-05,Credit Card
+T00013,C0200,MICHAEL SMITH,Laptop,Electronics,4,245.39,Store-D,Los Angeles,CA,2024/13/40,Debit Card
+T00183,C0042,mary smith,T-Shirt,Apparel,5,314.42,Store-A,New York,NY,,Credit Card
+T00369,C0050,,Smartphone,Electronics,5,-154.31,Store-E,Seattle,WA,06-Apr-2024,Credit Card
+T00637,C0024,james jones,Microwave,Appliances,7,223.77,Store-D,Houston,TX,03/18/2024,Credit Card
+T00656,C0100,  james garcia  ,Headphones,Electronics,2,,Store-A,Phoenix,AZ,28-Nov-2024,Debit Card
+T00224,C0261,william anderson,Microwave,Appliances,2,272.42,Store-A,Phoenix,AZ,07-Nov-2024,Gift Card
+T00741,C0103,  robert davis  ,Pen Set,Stationery,3,180.8,Store-A,San Francisco,CA,17-Feb-2024,Credit Card
+T00744,C0099,   ,Blender,Appliances,3,87.86,Store-E,Los Angeles,CA,31-02-2024,Credit Card
+T00721,C0277,  william rodriguez  ,Bookshelf,Furniture,6,391.07,Store-E,New York,NY,03/04/2024,Gift Card
+T00582,C0002,david jones,  Monitor  ,Electronics,5,89.66,Store-E,Chicago,IL,16-Oct-2024,Debit Card
+T00487,C0162,michael garcia,Laptop,Electronics,5,239.25,Store-C,Phoenix,AZ,2024-07-20,Cash
+T00543,C0195,linda garcia,Smartphone,Electronics,9,43.22,Store-C,Chicago,IL,2024-04-09,Credit Card
+T00466,C0023,john lopez,Office Chair,Furniture,10,231.62,Store-B,Phoenix,AZ,18-Nov-2024,Credit Card
+T00622,C0040,   ,Jeans,Apparel,-2,498.92,Store-B,Miami,FL,not-a-date,Gift Card
+T00496,C0082,john anderson,Keyboard,Electronics,4,31.02,Store-E,Chicago,IL,,PayPal
+T00821,C0063,MICHAEL MILLER,Sneakers,Apparel,7,247.33,Store-A,  Chicago  ,IL,2024-02-09,Gift Card
+T00668,C0097,MICHAEL JOHNSON,  Office Chair  ,Furniture,6,5.79,Store-C,Chicago,IL,06/13/2024,PayPal
+T00457,C0092,richard davis,Smartphone,Electronics,6,236.44,Store-C,Seattle,WA,03-Jun-2024,Gift Card
+T00394,C0094,richard jones,Sneakers,Apparel,3,345.3,Store-D,Dallas,TX,2024-10-08,Credit Card
+T00676,C0137,JAMES WILSON,Smartphone,Electronics,3,139.98,Store-C,  Miami  ,FL,01-Apr-2024,Debit Card
+T00714,C0269,james rodriguez,Laptop,Electronics,-4,-436.65,Store-A,  Dallas  ,TX,not-a-date,Credit Card
+T00376,C0040,   ,Laptop,Electronics,6,312.87,Store-E,San Francisco,CA,07-Aug-2024,PayPal
+T00413,C0250,robert smith,Monitor,Electronics,8,299.94,Store-A,Phoenix,AZ,19-Jul-2024,Gift Card
+T00075,C0162,elizabeth hernandez,Office Chair,Furniture,10,227.21,Store-A,Seattle,WA,10-Nov-2024,Gift Card
+T00935,C0273,mary hernandez,Bookshelf,Furniture,10,173.39,Store-D,Chicago,IL,06/13/2024,Gift Card
+T00501,C0011,BARBARA ANDERSON,Office Chair,Furniture,7,66.99,Store-E,Phoenix,AZ,2024-09-16,Gift Card
+T00597,C0055,david jones,Desk,Furniture,5,479.75,Store-D,  Seattle  ,WA,2024-05-15,Gift Card
+T00115,C0294,james anderson,Headphones,Electronics,6,,Store-B,Boston,MA,2024-09-15,Debit Card
+T00418,C0054,SUSAN JOHNSON,Notebook,Stationery,2,391.92,Store-A,Seattle,WA,06-Jun-2024,PayPal
+T00090,C0180,elizabeth lopez,Office Chair,Furniture,2,332.16,Store-C,Boston,MA,2024-07-09,Credit Card
+T00977,C0136,MARY MARTINEZ,Office Chair,Furniture,9,299.59,Store-D,Chicago,IL,2024-11-05,Debit Card
+T00920,C0206,jennifer lopez,  Desk  ,Furniture,4,70.67,Store-E,Chicago,IL,08/01/2024,Debit Card
+T00847,C0146,ROBERT MARTINEZ,  Laptop  ,Electronics,7,247.73,Store-D,Chicago,IL,2024-05-06,PayPal
+T00732,C0260,  jennifer smith  ,Pen Set,Stationery,8,378.61,Store-E,Dallas,TX,09/18/2024,PayPal
+T00012,C0237,  WILLIAM DAVIS  ,Monitor,Electronics,6,59.09,Store-A,New York,NY,2024-09-04,Gift Card
+T00397,C0235,linda brown,  Sneakers  ,Apparel,3,-488.18,Store-D,  San Francisco  ,CA,2024/13/40,PayPal
+T00569,C0272,robert martinez,T-Shirt,Apparel,2,445.28,Store-A,  Dallas  ,TX,06/14/2024,Cash
+T00043,C0085,   ,Monitor,Electronics,3,414.18,Store-E,Boston,MA,not-a-date,PayPal
+T00168,C0300,  robert brown  ,  Blender  ,Appliances,7,369.0,Store-A,Houston,TX,not-a-date,Gift Card
+T00417,C0286,JENNIFER WILSON,Microwave,Appliances,4,115.93,Store-B,Phoenix,AZ,2024-09-20,Credit Card
+T00804,C0154,,Coffee Maker,Appliances,7,332.48,Store-C,Seattle,WA,not-a-date,PayPal
+T00427,C0263,william williams,Pen Set,Stationery,8,211.38,Store-A,Phoenix,AZ,2024-08-16,Debit Card
+T00936,C0259,richard hernandez,  Office Chair  ,Furniture,4,115.02,Store-D,Phoenix,AZ,,PayPal
+T00550,C0082,james williams,Smartphone,Electronics,1,126.18,Store-A,Miami,FL,2024-08-22,Cash
+T00729,C0014,richard hernandez,T-Shirt,Apparel,10,23.45,Store-B,  Seattle  ,WA,04-Jun-2024,PayPal
+T00653,C0287,richard hernandez,Monitor,Electronics,6,433.74,Store-B,Boston,MA,2024-03-24,Debit Card
+T00258,C0216,susan williams,Pen Set,Stationery,7,234.56,Store-E,Seattle,WA,02/03/2024,Cash
+T00336,C0158,patricia davis,Headphones,Electronics,3,-17.56,Store-D,Seattle,WA,02-Jan-2024,Credit Card
+T00016,C0110,   ,Microwave,Appliances,-5,498.07,Store-B,Los Angeles,CA,08-Feb-2024,Cash
+T00685,C0274,robert lopez,Smartphone,Electronics,8,39.83,Store-D,Phoenix,AZ,02-Dec-2024,PayPal
+T00325,C0090,barbara williams,Coffee Maker,Appliances,1,303.89,Store-B,Houston,TX,2024-09-28,Cash
+T00347,C0077,elizabeth brown,Pen Set,Stationery,7,127.09,Store-A,Seattle,WA,not-a-date,PayPal
+T00223,C0005,elizabeth rodriguez,  T-Shirt  ,Apparel,6,150.32,Store-C,Chicago,IL,11/20/2024,Credit Card
+T00180,C0246,linda miller,Monitor,Electronics,-4,484.71,Store-E,New York,NY,11/08/2024,PayPal
+T00100,C0235,  linda smith  ,Microwave,Appliances,8,236.07,Store-B,Chicago,IL,02-Jan-2024,PayPal
+T00522,C0007,JENNIFER GARCIA,Blender,Appliances,10,96.5,Store-B,Seattle,WA,26-Dec-2024,Gift Card
+T00023,C0221,BARBARA LOPEZ,  Desk  ,Furniture,-4,-463.16,Store-C,Houston,TX,2024-11-28,Cash
+T00357,C0280,linda garcia,Office Chair,Furniture,1,252.21,Store-C,Boston,MA,16-May-2024,Gift Card
+T00751,C0082,  BARBARA BROWN  ,Pen Set,Stationery,7,-384.73,Store-D,  Houston  ,TX,09/11/2024,Cash
+T00915,C0016,WILLIAM JONES,Desk,Furniture,3,399.16,Store-B,Houston,TX,2024-04-01,Gift Card
+T00528,C0006,robert garcia,T-Shirt,Apparel,9,71.14,Store-B,Dallas,TX,06-May-2024,Credit Card
+T00341,C0256,  ELIZABETH LOPEZ  ,Pen Set,Stationery,5,208.96,Store-A,San Francisco,CA,not-a-date,Gift Card
+T00432,C0012,  michael martinez  ,Coffee Maker,Appliances,10,404.43,Store-B,Chicago,IL,,Credit Card
+T00588,C0151,JOHN JONES,  Pen Set  ,Stationery,3,148.44,Store-A,San Francisco,CA,2024-10-04,PayPal
+T00886,C0106,john smith,  Headphones  ,Electronics,2,169.38,Store-B,Dallas,TX,02/17/2024,Gift Card
+T00204,C0061,JOHN MILLER,Laptop,Electronics,2,138.64,Store-A,Houston,TX,07-Oct-2024,Gift Card
+T00781,C0241,patricia anderson,Keyboard,Electronics,10,118.32,Store-C,Dallas,TX,02/13/2024,Gift Card
+T00094,C0283,jennifer rodriguez,  T-Shirt  ,Apparel,4,122.18,Store-A,  Boston  ,MA,31-02-2024,PayPal
+T00595,C0062,,Blender,Appliances,10,61.78,Store-B,New York,NY,31-02-2024,Credit Card
+T00069,C0193,  david smith  ,T-Shirt,Apparel,3,203.39,Store-C,New York,NY,24-May-2024,Gift Card
+T00663,C0295,james davis,Microwave,Appliances,6,236.09,Store-D,Los Angeles,CA,09-Apr-2024,Gift Card
+T00285,C0028,   ,Smartphone,Electronics,6,365.6,Store-E,Chicago,IL,01-May-2024,Credit Card
+T00853,C0021,elizabeth brown,Microwave,Appliances,7,496.85,Store-E,Boston,MA,not-a-date,Cash
+T00435,C0052,james jones,Notebook,Stationery,8,-318.6,Store-E,Boston,MA,31-02-2024,Credit Card
+T00154,C0120,james miller,Coffee Maker,Appliances,5,333.93,Store-A,Los Angeles,CA,not-a-date,Debit Card
+T00076,C0047,robert johnson,Smartphone,Electronics,5,23.62,Store-E,Dallas,TX,2024-10-18,PayPal
+T00778,C0181,susan williams,Blender,Appliances,4,363.25,Store-A,Boston,MA,16-Dec-2024,Debit Card
+T00447,C0247,john hernandez,Monitor,Electronics,2,421.19,Store-D,New York,NY,2024-03-26,Credit Card
+T00189,C0051,robert anderson,Smartphone,Electronics,6,-409.61,Store-B,  Seattle  ,WA,15-Dec-2024,Cash
+T00272,C0135,john johnson,T-Shirt,Apparel,5,301.35,Store-D,  Dallas  ,TX,2024/13/40,Credit Card
+T00237,C0118,john garcia,Keyboard,Electronics,2,144.0,Store-C,Seattle,WA,31-02-2024,Debit Card
+T00488,C0128,elizabeth johnson,Microwave,Appliances,-4,444.55,Store-E,Los Angeles,CA,2024/13/40,Credit Card
+T00560,C0017,  david brown  ,  Blender  ,Appliances,5,451.82,Store-B,Houston,TX,27-Sep-2024,Cash
+T00118,C0238,susan smith,Keyboard,Electronics,9,68.04,Store-E,Dallas,TX,07/27/2024,Debit Card
+T00868,C0097,robert martinez,Desk,Furniture,9,206.92,Store-B,  San Francisco  ,CA,2024/13/40,Gift Card
+T00513,C0128,john garcia,Headphones,Electronics,9,30.2,Store-A,Dallas,TX,10-Aug-2024,Debit Card
+T00590,C0134,michael miller,Headphones,Electronics,8,128.12,Store-E,Houston,TX,14-Oct-2024,Gift Card
+T00631,C0062,linda jones,Desk,Furniture,10,225.19,Store-D,Houston,TX,02/28/2024,Cash
+T00127,C0025,  susan anderson  ,Keyboard,Electronics,9,478.83,Store-D,  Boston  ,MA,2024-11-08,Debit Card
+T00117,C0070,LINDA SMITH,Headphones,Electronics,2,34.83,Store-D,New York,NY,31-02-2024,Credit Card
+T00474,C0300,,Office Chair,Furniture,8,,Store-E,Dallas,TX,2024-04-17,Debit Card
+T00738,C0221,  robert lopez  ,Pen Set,Stationery,,477.59,Store-B,San Francisco,CA,,Gift Card
+T00058,C0203,SUSAN WILSON,  Notebook  ,Stationery,4,363.49,Store-E,  Los Angeles  ,CA,22-Jun-2024,Gift Card
+T00719,C0176,william davis,Microwave,Appliances,3,404.46,Store-C,  Dallas  ,TX,2024-06-14,Gift Card
+T00967,C0127,JENNIFER JONES,Blender,Appliances,,340.15,Store-A,  Miami  ,FL,not-a-date,Credit Card
+T00370,C0292,william wilson,  Headphones  ,Electronics,5,177.18,Store-E,San Francisco,CA,09/07/2024,Cash
+T00269,C0022,MARY MILLER,Desk,Furniture,7,87.84,Store-D,Los Angeles,CA,2024-03-12,Debit Card
+T00047,C0160,david martinez,Desk,Furniture,5,350.63,Store-E,Houston,TX,2024-04-27,PayPal
+T00350,C0172,patricia wilson,Smartphone,Electronics,5,308.19,Store-A,Houston,TX,2024-11-12,Credit Card
+T00196,C0114,elizabeth anderson,Pen Set,Stationery,7,369.68,Store-D,Houston,TX,12-Nov-2024,Debit Card
+T00103,C0273,robert martinez,Keyboard,Electronics,6,495.35,Store-E,Dallas,TX,12-Jan-2024,Credit Card
+T00887,C0017,david jones,Notebook,Stationery,9,381.27,Store-A,Los Angeles,CA,2024-12-01,Credit Card
+T00790,C0204,elizabeth garcia,Desk,Furniture,-2,8.54,Store-E,  Miami  ,FL,24-Nov-2024,Cash
+T00784,C0074,  susan anderson  ,Smartphone,Electronics,9,396.4,Store-A,Chicago,IL,03-Jul-2024,PayPal
+T00264,C0200,michael miller,Blender,Appliances,1,98.34,Store-B,Miami,FL,07/21/2024,Gift Card
+T00444,C0028,patricia johnson,Pen Set,Stationery,10,467.86,Store-E,Phoenix,AZ,not-a-date,PayPal
+T00946,C0279,mary rodriguez,Keyboard,Electronics,3,147.52,Store-A,Dallas,TX,2024-04-27,Debit Card
+T00305,C0275,linda williams,Desk,Furniture,8,399.64,Store-D,Dallas,TX,2024-07-24,Gift Card
+T00342,C0107,william rodriguez,Bookshelf,Furniture,9,311.37,Store-B,  Chicago  ,IL,31-02-2024,Debit Card
+T00639,C0011,BARBARA BROWN,Jeans,Apparel,3,169.09,Store-E,  Chicago  ,IL,not-a-date,Debit Card
+T00314,C0066,john jones,Microwave,Appliances,2,178.96,Store-D,Seattle,WA,2024-02-11,Cash
+T00150,C0211,   ,Blender,Appliances,9,341.25,Store-C,Houston,TX,03/23/2024,Debit Card
+T00125,C0161,richard anderson,Coffee Maker,Appliances,8,402.39,Store-E,Dallas,TX,2024-12-05,Cash
+T00834,C0153,  james brown  ,  Jeans  ,Apparel,7,429.67,Store-D,Houston,TX,2024-05-12,Cash
+T00873,C0233,   ,Blender,Appliances,1,382.5,Store-B,Houston,TX,28-Dec-2024,PayPal
+T00051,C0174,john johnson,Monitor,Electronics,1,207.94,Store-D,Boston,MA,,PayPal
+T00354,C0267,james anderson,Keyboard,Electronics,8,15.63,Store-D,Seattle,WA,21-Nov-2024,PayPal
+T00985,C0065,susan hernandez,  Microwave  ,Appliances,3,181.01,Store-E,Los Angeles,CA,2024/13/40,Gift Card
+T00143,C0222,RICHARD MILLER,Bookshelf,Furniture,3,216.05,Store-E,Boston,MA,31-02-2024,Credit Card
+T00471,C0086,patricia johnson,Headphones,Electronics,1,100.12,Store-A,New York,NY,27-Feb-2024,Cash
+T00400,C0252,jennifer miller,Sneakers,Apparel,5,381.97,Store-B,Houston,TX,not-a-date,Debit Card
+T00666,C0282,JAMES DAVIS,Bookshelf,Furniture,4,279.9,Store-B,Chicago,IL,2024/13/40,Credit Card
+T00321,C0280,barbara brown,Notebook,Stationery,3,8.68,Store-A,Phoenix,AZ,16-Oct-2024,Credit Card
+T00020,C0084,elizabeth lopez,Desk,Furniture,6,442.65,Store-B,Chicago,IL,06-Jan-2024,PayPal
+T00859,C0129,JENNIFER WILLIAMS,Notebook,Stationery,10,46.22,Store-E,Boston,MA,02/03/2024,Debit Card
+T00838,C0189,elizabeth davis,  Laptop  ,Electronics,9,226.94,Store-E,Boston,MA,31-02-2024,Gift Card
+T00877,C0221,richard brown,Jeans,Apparel,4,429.61,Store-A,Seattle,WA,02/19/2024,Debit Card
+T00408,C0056,,Sneakers,Apparel,9,,Store-D,  Houston  ,TX,24-Nov-2024,Cash
+T00538,C0009,BARBARA JOHNSON,Headphones,Electronics,9,348.28,Store-D,Miami,FL,02-Feb-2024,Cash
+T00661,C0258,david wilson,Jeans,Apparel,4,219.76,Store-C,  San Francisco  ,CA,04/09/2024,PayPal
+T00039,C0028,,Bookshelf,Furniture,1,67.66,Store-B,Dallas,TX,2024-08-04,Gift Card
+T00176,C0166,jennifer lopez,  Bookshelf  ,Furniture,1,309.0,Store-B,New York,NY,2024-03-25,Gift Card
+T00246,C0254,elizabeth smith,Smartphone,Electronics,7,262.9,Store-B,Phoenix,AZ,09/10/2024,Credit Card
+T00880,C0183,robert smith,Desk,Furniture,2,293.53,Store-E,Phoenix,AZ,2024-01-24,Gift Card
+T00712,C0108,JOHN LOPEZ,Coffee Maker,Appliances,-2,9.59,Store-C,Dallas,TX,07/27/2024,PayPal
+T00802,C0080,richard johnson,Jeans,Apparel,7,178.81,Store-B,Boston,MA,2024-09-26,PayPal
+T00912,C0186,barbara brown,Sneakers,Apparel,3,158.2,Store-E,  New York  ,NY,2024-09-25,Cash
+T00155,C0118,susan miller,Bookshelf,Furniture,1,-175.07,Store-A,  Boston  ,MA,06/10/2024,PayPal
+T00288,C0127,LINDA RODRIGUEZ,Monitor,Electronics,10,97.28,Store-C,Dallas,TX,07/24/2024,Credit Card
+T00626,C0286,michael miller,Smartphone,Electronics,-2,70.53,Store-C,  Phoenix  ,AZ,2024-06-19,Credit Card
+T00889,C0252,elizabeth hernandez,Monitor,Electronics,5,47.1,Store-A,Boston,MA,2024-05-17,Cash
+T00570,C0239,  jennifer lopez  ,Bookshelf,Furniture,6,390.86,Store-C,Los Angeles,CA,,Gift Card
+T00791,C0015,  robert miller  ,T-Shirt,Apparel,4,131.86,Store-E,Boston,MA,2024-04-06,Credit Card
+T00018,C0048,linda jones,Blender,Appliances,6,318.95,Store-C,  Miami  ,FL,06/25/2024,Cash
+T00128,C0273,ELIZABETH DAVIS,Laptop,Electronics,6,,Store-A,  Chicago  ,IL,09-Dec-2024,Credit Card
+T00323,C0151,barbara garcia,Smartphone,Electronics,1,258.77,Store-A,Dallas,TX,24-Oct-2024,Gift Card
+T00256,C0051,ROBERT RODRIGUEZ,Sneakers,Apparel,9,161.28,Store-A,Seattle,WA,2024-05-16,PayPal
+T00701,C0029,ROBERT MARTINEZ,Pen Set,Stationery,7,454.9,Store-C,New York,NY,2024-08-10,PayPal
+T00211,C0230,patricia johnson,  Microwave  ,Appliances,,323.44,Store-D,Houston,TX,2024-02-16,Credit Card
+T00191,C0238,jennifer lopez,Laptop,Electronics,4,128.5,Store-A,San Francisco,CA,31-02-2024,Debit Card
+T00116,C0158,  linda martinez  ,Pen Set,Stationery,8,229.45,Store-D,Los Angeles,CA,01/24/2024,Gift Card
+T00657,C0099,   ,T-Shirt,Apparel,-4,335.52,Store-E,  Boston  ,MA,05/03/2024,PayPal
+T00607,C0019,  patricia davis  ,Keyboard,Electronics,6,333.35,Store-A,Chicago,IL,2024-10-24,Gift Card
+T00181,C0048,michael williams,Headphones,Electronics,6,56.84,Store-E,New York,NY,2024/13/40,Gift Card
+T00302,C0148,david rodriguez,Sneakers,Apparel,4,59.1,Store-C,Boston,MA,20-Oct-2024,Debit Card
+T00807,C0260,,Sneakers,Apparel,-2,339.25,Store-E,Los Angeles,CA,not-a-date,Cash
+T00758,C0154,john garcia,  T-Shirt  ,Apparel,3,197.28,Store-D,Chicago,IL,09/28/2024,PayPal
+T00622,C0040,   ,Jeans,Apparel,-2,498.92,Store-B,Miami,FL,not-a-date,Gift Card
+T00782,C0142,robert johnson,Microwave,Appliances,8,446.0,Store-C,Los Angeles,CA,01/16/2024,Debit Card
+T00706,C0222,jennifer davis,Coffee Maker,Appliances,3,41.15,Store-D,Seattle,WA,not-a-date,Credit Card
+T00518,C0122,JOHN WILLIAMS,  Jeans  ,Apparel,7,479.05,Store-C,Boston,MA,2024-10-24,PayPal
+T00373,C0252,LINDA HERNANDEZ,Sneakers,Apparel,7,39.46,Store-D,Houston,TX,2024-11-22,Credit Card
+T00046,C0278,michael anderson,Jeans,Apparel,-1,165.02,Store-A,Boston,MA,31-02-2024,Credit Card
+T00964,C0028,  john smith  ,Blender,Appliances,1,42.1,Store-C,San Francisco,CA,,Credit Card
+T00158,C0037,michael johnson,Desk,Furniture,1,397.92,Store-A,Phoenix,AZ,31-02-2024,Cash
+T00941,C0220,john williams,T-Shirt,Apparel,9,428.94,Store-C,San Francisco,CA,31-02-2024,Gift Card
+T00172,C0152,john smith,Jeans,Apparel,4,141.12,Store-E,Phoenix,AZ,2024/13/40,PayPal
+T00017,C0054,james hernandez,Office Chair,Furniture,5,493.68,Store-B,Seattle,WA,02/24/2024,Cash
+T00512,C0271,patricia lopez,Laptop,Electronics,1,352.78,Store-A,Miami,FL,03/22/2024,Debit Card
+T00049,C0077,susan martinez,Sneakers,Apparel,9,6.27,Store-D,Dallas,TX,31-02-2024,Cash
+T00192,C0084,barbara johnson,Pen Set,Stationery,6,447.77,Store-B,Miami,FL,11/08/2024,Cash
+T00893,C0091,james jones,Monitor,Electronics,9,280.12,Store-D,Phoenix,AZ,04/17/2024,PayPal
+T00516,C0225,robert johnson,Bookshelf,Furniture,5,446.64,Store-C,Seattle,WA,01/12/2024,Credit Card
+T00947,C0005,,Desk,Furniture,1,313.91,Store-E,Miami,FL,05/16/2024,Debit Card
+T00731,C0047,susan brown,T-Shirt,Apparel,2,310.12,Store-C,San Francisco,CA,2024/13/40,Cash
+T00481,C0224,MARY MILLER,Pen Set,Stationery,10,,Store-C,Houston,TX,21-Aug-2024,Credit Card
+T00284,C0177,MICHAEL MILLER,Headphones,Electronics,6,290.13,Store-A,Houston,TX,2024/13/40,PayPal
+T00938,C0187,,Desk,Furniture,6,138.22,Store-C,  Boston  ,MA,2024-05-15,Cash
+T00698,C0156,robert brown,Office Chair,Furniture,8,395.43,Store-C,Dallas,TX,27-Jun-2024,PayPal
+T00226,C0133,william johnson,Notebook,Stationery,-1,,Store-D,Dallas,TX,2024-07-11,PayPal
+T00027,C0272,  mary davis  ,Bookshelf,Furniture,9,280.92,Store-E,San Francisco,CA,31-02-2024,Debit Card
+T00830,C0091,,Sneakers,Apparel,2,50.67,Store-D,Houston,TX,2024-03-08,Debit Card
+T00438,C0244,  james lopez  ,  Coffee Maker  ,Appliances,6,232.6,Store-A,Seattle,WA,31-02-2024,Gift Card
+T00860,C0222,jennifer smith,  Microwave  ,Appliances,9,495.6,Store-E,San Francisco,CA,07/07/2024,Debit Card
+T00365,C0186,richard jones,  Monitor  ,Electronics,9,161.52,Store-E,Miami,FL,03/01/2024,Gift Card
+T00230,C0170,robert johnson,Smartphone,Electronics,9,,Store-B,  Boston  ,MA,10/03/2024,Cash
+T00038,C0142,barbara williams,Coffee Maker,Appliances,4,372.73,Store-E,Chicago,IL,02/27/2024,Cash
+T00670,C0218,DAVID MILLER,Microwave,Appliances,7,10.74,Store-A,San Francisco,CA,17-Aug-2024,PayPal
+T00236,C0115,  david anderson  ,Coffee Maker,Appliances,10,328.57,Store-C,Houston,TX,not-a-date,Gift Card
+T00375,C0251,JOHN WILSON,Coffee Maker,Appliances,10,493.82,Store-B,  Phoenix  ,AZ,2024-12-02,PayPal
+T00470,C0003,,  Smartphone  ,Electronics,2,157.62,Store-D,Boston,MA,04/12/2024,Debit Card
+T00102,C0206,  jennifer wilson  ,Monitor,Electronics,7,493.46,Store-A,  San Francisco  ,CA,31-02-2024,Debit Card
+T00688,C0082,jennifer martinez,Coffee Maker,Appliances,-2,147.77,Store-C,Miami,FL,22-Aug-2024,Debit Card
+T00904,C0209,susan lopez,Coffee Maker,Appliances,2,467.22,Store-A,Dallas,TX,01-Nov-2024,Debit Card
+T00983,C0284,linda jones,Sneakers,Apparel,1,278.16,Store-C,Los Angeles,CA,31-02-2024,Debit Card
+T00913,C0076,  michael garcia  ,Laptop,Electronics,2,451.61,Store-C,Dallas,TX,14-Mar-2024,Credit Card
+T00195,C0030,patricia williams,Coffee Maker,Appliances,5,476.33,Store-E,Dallas,TX,06/22/2024,Credit Card
+T00908,C0192,william williams,Notebook,Stationery,4,335.22,Store-A,  Chicago  ,IL,not-a-date,Gift Card
+T00918,C0230,ELIZABETH JONES,Smartphone,Electronics,5,448.38,Store-D,Dallas,TX,07/22/2024,Gift Card
+T00504,C0019,,T-Shirt,Apparel,4,333.0,Store-C,Miami,FL,04/05/2024,Gift Card
+T00987,C0244,patricia lopez,Bookshelf,Furniture,10,85.81,Store-A,Dallas,TX,02-Apr-2024,Cash
+T00883,C0081,elizabeth martinez,Bookshelf,Furniture,9,442.5,Store-E,San Francisco,CA,31-02-2024,Debit Card
+T00580,C0026,jennifer smith,Monitor,Electronics,7,201.48,Store-D,Boston,MA,04/13/2024,Gift Card
+T00161,C0071,DAVID LOPEZ,Sneakers,Apparel,10,,Store-B,Los Angeles,CA,17-Jun-2024,Debit Card
+T00681,C0231,michael davis,T-Shirt,Apparel,6,268.59,Store-B,Los Angeles,CA,18-Jan-2024,PayPal
+T00163,C0023,barbara johnson,Pen Set,Stationery,3,55.94,Store-A,Miami,FL,2024/13/40,Debit Card
+T00747,C0025,barbara martinez,Blender,Appliances,1,49.15,Store-A,New York,NY,07-Jul-2024,Gift Card
+T00153,C0234,JAMES JOHNSON,  Pen Set  ,Stationery,1,-314.96,Store-D,Dallas,TX,05-Dec-2024,Debit Card
+T00894,C0205,   ,Desk,Furniture,7,81.66,Store-C,Boston,MA,19-Sep-2024,PayPal
+T00827,C0293,MARY DAVIS,Jeans,Apparel,1,283.84,Store-D,  Miami  ,FL,31-02-2024,Credit Card
+T00803,C0013,  william hernandez  ,  Keyboard  ,Electronics,5,206.03,Store-C,  Los Angeles  ,CA,2024-03-27,Credit Card
+T00112,C0049,SUSAN MILLER,Blender,Appliances,4,428.79,Store-B,Miami,FL,01-Apr-2024,PayPal
+T00227,C0258,james lopez,  Monitor  ,Electronics,-5,,Store-C,Boston,MA,31-02-2024,PayPal
+T00733,C0069,john lopez,Headphones,Electronics,10,333.28,Store-A,Chicago,IL,27-Dec-2024,Gift Card
+T00104,C0299,richard martinez,Sneakers,Apparel,1,136.44,Store-E,Miami,FL,2024/13/40,Debit Card
+T00422,C0229,william martinez,Jeans,Apparel,6,8.91,Store-E,Boston,MA,,PayPal
+T00420,C0016,linda anderson,Keyboard,Electronics,4,217.27,Store-A,Boston,MA,2024-09-03,Cash
+T00998,C0275,DAVID MILLER,  Coffee Maker  ,Appliances,9,129.34,Store-D,Los Angeles,CA,2024/13/40,Debit Card
+T00587,C0063,elizabeth rodriguez,T-Shirt,Apparel,7,141.74,Store-D,Dallas,TX,2024-06-10,Credit Card
+T00828,C0272,john brown,Sneakers,Apparel,5,498.56,Store-A,Houston,TX,06/02/2024,Credit Card
+T00673,C0253,  WILLIAM JOHNSON  ,Smartphone,Electronics,1,201.13,Store-C,Miami,FL,08/23/2024,Gift Card
+T00120,C0258,,Smartphone,Electronics,9,432.55,Store-B,Phoenix,AZ,19-Dec-2024,Gift Card
+T00054,C0218,linda garcia,Coffee Maker,Appliances,8,340.42,Store-D,New York,NY,not-a-date,Debit Card
+T00152,C0109,richard rodriguez,Laptop,Electronics,8,350.16,Store-C,Los Angeles,CA,06/18/2024,Gift Card
+T00404,C0025,barbara wilson,Laptop,Electronics,10,165.83,Store-C,Dallas,TX,2024-01-24,Gift Card
+T00741,C0103,  robert davis  ,Pen Set,Stationery,3,180.8,Store-A,San Francisco,CA,17-Feb-2024,Credit Card
+T00208,C0184,elizabeth hernandez,Keyboard,Electronics,3,456.06,Store-B,New York,NY,31-02-2024,Credit Card
+T00659,C0127,james brown,Office Chair,Furniture,10,14.95,Store-B,Los Angeles,CA,05-Dec-2024,Credit Card
+T00897,C0257,barbara johnson,Coffee Maker,Appliances,9,459.44,Store-C,Houston,TX,2024-03-15,Cash
+T00810,C0143,  david rodriguez  ,Pen Set,Stationery,7,-264.96,Store-D,  Dallas  ,TX,09-Feb-2024,PayPal
+T00009,C0217,william williams,Pen Set,Stationery,9,68.55,Store-E,Los Angeles,CA,07-Dec-2024,PayPal
+T00929,C0129,susan rodriguez,Keyboard,Electronics,1,347.44,Store-C,New York,NY,20-May-2024,Gift Card
+T00037,C0177,david martinez,Pen Set,Stationery,2,205.18,Store-E,Seattle,WA,15-Dec-2024,Cash
+T00453,C0034,richard martinez,  Desk  ,Furniture,6,332.15,Store-B,Houston,TX,,Cash
+T00652,C0110,SUSAN RODRIGUEZ,Monitor,Electronics,7,354.59,Store-C,Chicago,IL,31-02-2024,Cash
+T00254,C0176,robert brown,Desk,Furniture,6,431.61,Store-D,Phoenix,AZ,23-Jul-2024,Cash
+T00304,C0166,richard johnson,Microwave,Appliances,4,-104.59,Store-A,Dallas,TX,2024-06-13,Debit Card
+T00794,C0141,,Monitor,Electronics,10,,Store-C,New York,NY,12/19/2024,Credit Card
+T00572,C0146,jennifer martinez,  Pen Set  ,Stationery,-3,66.43,Store-E,Seattle,WA,08/10/2024,PayPal
+T00624,C0118,linda martinez,Sneakers,Apparel,,42.84,Store-B,Dallas,TX,2024/13/40,Gift Card
+T00755,C0058,john williams,Notebook,Stationery,2,302.82,Store-D,New York,NY,01/20/2024,Cash
+T00765,C0094,susan garcia,Keyboard,Electronics,8,14.88,Store-A,Phoenix,AZ,19-Nov-2024,Cash
+T00263,C0005,susan williams,Blender,Appliances,3,5.05,Store-D,Dallas,TX,2024-08-10,PayPal
+T00611,C0279,DAVID JOHNSON,Microwave,Appliances,4,69.21,Store-C,Dallas,TX,15-Apr-2024,Cash
+T00298,C0215,susan williams,Jeans,Apparel,6,331.47,Store-D,New York,NY,03/04/2024,Debit Card
+T00415,C0185,michael anderson,Microwave,Appliances,8,150.23,Store-B,Miami,FL,2024-05-23,PayPal
+T00151,C0048,michael miller,Keyboard,Electronics,7,290.83,Store-C,Dallas,TX,,Gift Card
+T00836,C0052,james brown,Jeans,Apparel,6,234.33,Store-A,Seattle,WA,not-a-date,Gift Card
+T00641,C0141,JENNIFER MILLER,Keyboard,Electronics,7,304.82,Store-A,Los Angeles,CA,31-02-2024,Cash
+T00944,C0003,   ,Bookshelf,Furniture,2,434.9,Store-D,  San Francisco  ,CA,2024/13/40,Credit Card
+T00551,C0034,michael wilson,Notebook,Stationery,8,94.24,Store-E,Seattle,WA,not-a-date,Cash
+T00856,C0200,  robert wilson  ,Blender,Appliances,8,110.64,Store-C,Miami,FL,2024-11-07,PayPal
+T00489,C0042,patricia martinez,Microwave,Appliances,1,369.23,Store-D,New York,NY,,Gift Card
+T00711,C0223,jennifer garcia,Monitor,Electronics,-4,203.15,Store-C,Seattle,WA,31-02-2024,Credit Card
+T00148,C0127,michael johnson,T-Shirt,Apparel,1,223.48,Store-A,Boston,MA,2024-06-28,PayPal
+T00147,C0235,james jones,Sneakers,Apparel,2,398.96,Store-D,Seattle,WA,2024-02-19,Cash
+T00966,C0186,,Office Chair,Furniture,5,-34.03,Store-D,New York,NY,,PayPal
+T00989,C0133,BARBARA JOHNSON,Sneakers,Apparel,8,244.7,Store-E,Phoenix,AZ,2024-11-02,PayPal
+T00787,C0174,patricia johnson,  Pen Set  ,Stationery,3,263.78,Store-C,Los Angeles,CA,2024-08-13,Gift Card
+T00660,C0226,robert brown,Jeans,Apparel,3,209.92,Store-D,Houston,TX,2024/13/40,Credit Card
+T00349,C0238,barbara miller,Notebook,Stationery,1,234.56,Store-A,Miami,FL,13-Feb-2024,Gift Card
+T00464,C0244,susan brown,Keyboard,Electronics,2,452.28,Store-E,Boston,MA,,Debit Card
+T00326,C0086,michael brown,Headphones,Electronics,3,377.62,Store-C,  San Francisco  ,CA,2024-05-25,Credit Card
+T00187,C0215,james wilson,  Jeans  ,Apparel,6,262.25,Store-B,  Boston  ,MA,2024-10-19,Credit Card
+T00124,C0105,barbara wilson,Desk,Furniture,1,99.06,Store-B,Dallas,TX,,Cash
+T00907,C0149,elizabeth brown,Monitor,Electronics,8,282.88,Store-A,  Seattle  ,WA,2024-05-18,Gift Card
+T00609,C0189,john johnson,Pen Set,Stationery,7,217.71,Store-C,New York,NY,01/08/2024,Credit Card
+T00144,C0251,JENNIFER GARCIA,Desk,Furniture,2,400.75,Store-C,Chicago,IL,2024-10-13,Cash
+T00752,C0045,michael anderson,Jeans,Apparel,5,134.44,Store-D,Houston,TX,31-02-2024,Credit Card
+T00762,C0019,richard martinez,Sneakers,Apparel,3,245.91,Store-A,  Dallas  ,TX,2024-01-28,Cash
+T00198,C0257,  elizabeth martinez  ,  Blender  ,Appliances,8,,Store-D,Seattle,WA,07/02/2024,Debit Card
+T00610,C0128,,Laptop,Electronics,9,495.51,Store-A,  Chicago  ,IL,06-Aug-2024,Credit Card
+T00280,C0112,  richard jones  ,Notebook,Stationery,5,293.17,Store-C,Dallas,TX,2024-03-16,Gift Card
+T00294,C0195,michael miller,Office Chair,Furniture,8,434.05,Store-D,Seattle,WA,2024-12-19,Gift Card
+T00884,C0275,james brown,Notebook,Stationery,10,368.04,Store-A,Houston,TX,02/26/2024,Credit Card
+T00401,C0288,  mary davis  ,Keyboard,Electronics,1,85.96,Store-D,  New York  ,NY,12/28/2024,Credit Card
+T00123,C0021,patricia smith,Desk,Furniture,8,50.77,Store-B,Dallas,TX,10/24/2024,PayPal
+T00184,C0032,linda jones,Jeans,Apparel,7,225.66,Store-A,  San Francisco  ,CA,2024/13/40,Gift Card
+T00203,C0214,  david anderson  ,Jeans,Apparel,10,-497.37,Store-A,Houston,TX,08/23/2024,Debit Card
+T00439,C0005,SUSAN MARTINEZ,  Headphones  ,Electronics,8,179.73,Store-C,Los Angeles,CA,08/01/2024,Credit Card
+T00247,C0203,mary jones,Bookshelf,Furniture,1,329.23,Store-B,Miami,FL,2024-12-23,Credit Card
+T00416,C0010,linda jones,Keyboard,Electronics,10,397.77,Store-C,San Francisco,CA,2024-03-06,Credit Card
+T00824,C0223,  robert johnson  ,Bookshelf,Furniture,8,446.48,Store-E,Phoenix,AZ,08/07/2024,Credit Card
+T00931,C0254,mary lopez,Office Chair,Furniture,8,391.22,Store-D,New York,NY,31-02-2024,Debit Card
+T00961,C0267,linda hernandez,  Blender  ,Appliances,7,270.39,Store-C,Miami,FL,2024-02-10,Gift Card
+T00955,C0020,  BARBARA ANDERSON  ,Keyboard,Electronics,2,185.33,Store-C,New York,NY,31-02-2024,Cash
+T00942,C0217,barbara hernandez,Notebook,Stationery,3,354.52,Store-C,Houston,TX,10/10/2024,Gift Card
+T00130,C0170,  barbara williams  ,Headphones,Electronics,7,240.62,Store-A,New York,NY,01/08/2024,Gift Card
+T00638,C0284,richard lopez,  Microwave  ,Appliances,1,15.45,Store-A,San Francisco,CA,06/18/2024,Debit Card
+T00403,C0166,JENNIFER MARTINEZ,Pen Set,Stationery,1,490.76,Store-A,Los Angeles,CA,31-02-2024,Cash
+T00412,C0231,barbara davis,Blender,Appliances,7,-87.22,Store-B,Seattle,WA,02-Jul-2024,Credit Card
+T00818,C0072,david hernandez,Blender,Appliances,9,142.87,Store-C,Chicago,IL,12-Nov-2024,Debit Card
+T00736,C0127,john garcia,Coffee Maker,Appliances,4,181.75,Store-E,  Phoenix  ,AZ,,Credit Card
+T00968,C0212,patricia smith,Smartphone,Electronics,,392.88,Store-A,Boston,MA,2024-05-25,PayPal
+T00220,C0227,patricia martinez,Jeans,Apparel,6,31.63,Store-C,Phoenix,AZ,09/24/2024,Debit Card
+T00642,C0255,WILLIAM RODRIGUEZ,Sneakers,Apparel,7,244.26,Store-C,Los Angeles,CA,2024/13/40,Gift Card
+T00970,C0142,susan anderson,Notebook,Stationery,8,169.41,Store-B,Los Angeles,CA,03/04/2024,Credit Card
+T00800,C0075,david williams,Coffee Maker,Appliances,6,228.13,Store-E,San Francisco,CA,12/06/2024,Debit Card
+T00855,C0039,  PATRICIA MILLER  ,Coffee Maker,Appliances,9,114.79,Store-C,Phoenix,AZ,2024-09-14,Gift Card
+T00975,C0271,elizabeth anderson,Smartphone,Electronics,9,-296.87,Store-B,Houston,TX,not-a-date,PayPal
+T00625,C0093,elizabeth davis,Coffee Maker,Appliances,2,213.41,Store-A,Houston,TX,not-a-date,Debit Card
+T00891,C0026,robert rodriguez,Coffee Maker,Appliances,7,121.72,Store-B,Boston,MA,2024-07-24,Gift Card
+T00808,C0040,  JENNIFER MILLER  ,Monitor,Electronics,8,85.56,Store-D,Boston,MA,07/25/2024,PayPal
+T00387,C0209,JENNIFER MARTINEZ,Office Chair,Furniture,8,32.39,Store-A,New York,NY,12/27/2024,Debit Card
+T00948,C0180,DAVID DAVIS,Notebook,Stationery,-2,204.99,Store-C,Dallas,TX,18-Jun-2024,PayPal
+T00510,C0157,susan brown,T-Shirt,Apparel,5,262.69,Store-C,Seattle,WA,2024-11-03,Debit Card
+T00268,C0282,JENNIFER WILLIAMS,Notebook,Stationery,4,342.31,Store-C,Los Angeles,CA,07-May-2024,Credit Card
+T00869,C0131,elizabeth anderson,Blender,Appliances,10,291.27,Store-D,  Dallas  ,TX,02/13/2024,Cash
+T00442,C0254,  michael jones  ,Notebook,Stationery,1,164.88,Store-A,New York,NY,02-Apr-2024,PayPal
+T00497,C0298,  william miller  ,Jeans,Apparel,5,461.92,Store-A,Los Angeles,CA,2024/13/40,Gift Card
+T00113,C0185,,Bookshelf,Furniture,6,362.83,Store-A,Seattle,WA,08/10/2024,PayPal
+T00692,C0234,barbara hernandez,Headphones,Electronics,9,131.76,Store-E,New York,NY,05/03/2024,Credit Card
+T00233,C0277,james rodriguez,Laptop,Electronics,10,385.75,Store-B,Boston,MA,25-Apr-2024,Debit Card
+T00923,C0073,MARY MILLER,Sneakers,Apparel,1,106.42,Store-D,Houston,TX,2024-03-06,Credit Card
+T00608,C0117,jennifer miller,  Pen Set  ,Stationery,1,250.82,Store-A,  San Francisco  ,CA,not-a-date,Gift Card
+T00672,C0013,jennifer jones,Notebook,Stationery,-4,29.79,Store-B,Houston,TX,,Cash
+T00374,C0103,JOHN JOHNSON,Keyboard,Electronics,10,372.01,Store-D,  Phoenix  ,AZ,,Gift Card
+T00664,C0296,william johnson,Microwave,Appliances,5,-464.85,Store-A,Seattle,WA,03/10/2024,Gift Card
+T00896,C0099,JENNIFER GARCIA,T-Shirt,Apparel,1,395.39,Store-A,Houston,TX,13-Aug-2024,PayPal
+T00234,C0072,richard martinez,Notebook,Stationery,7,10.24,Store-B,Boston,MA,10/22/2024,PayPal
+T00833,C0282,william wilson,Office Chair,Furniture,2,72.27,Store-D,Miami,FL,21-Aug-2024,Gift Card
+T00677,C0007,jennifer rodriguez,Headphones,Electronics,10,296.02,Store-C,Miami,FL,31-02-2024,Debit Card
+T00318,C0282,   ,Laptop,Electronics,7,426.99,Store-A,Miami,FL,04-Jun-2024,Credit Card
+T00649,C0189,susan anderson,T-Shirt,Apparel,6,464.3,Store-D,Boston,MA,09/18/2024,Credit Card
+T00411,C0108,james lopez,T-Shirt,Apparel,2,11.87,Store-B,Phoenix,AZ,07/27/2024,Credit Card
+T00953,C0093,richard davis,Blender,Appliances,10,433.39,Store-E,Chicago,IL,2024-10-15,Debit Card
+T00710,C0163,linda lopez,Office Chair,Furniture,9,379.52,Store-B,Boston,MA,,Gift Card
+T00359,C0202,david hernandez,Desk,Furniture,5,46.38,Store-C,Miami,FL,02-Sep-2024,PayPal
+T00259,C0267,linda wilson,Bookshelf,Furniture,5,304.67,Store-D,Dallas,TX,01/05/2024,Cash
+T00745,C0246,michael smith,Headphones,Electronics,3,409.7,Store-E,  Dallas  ,TX,03-Sep-2024,Gift Card
+T00628,C0269,  linda garcia  ,Notebook,Stationery,10,387.64,Store-D,San Francisco,CA,07/11/2024,Debit Card
+T00633,C0101,elizabeth miller,Microwave,Appliances,1,315.51,Store-B,Chicago,IL,,Debit Card
+T00283,C0247,michael wilson,Headphones,Electronics,1,134.97,Store-D,Seattle,WA,10/07/2024,Debit Card
+T00377,C0017,,Pen Set,Stationery,6,272.56,Store-A,Boston,MA,31-02-2024,PayPal
+T00385,C0033,michael miller,Desk,Furniture,4,344.23,Store-D,Dallas,TX,05/21/2024,Cash
+T00225,C0054,david wilson,Headphones,Electronics,9,315.33,Store-D,Los Angeles,CA,02/24/2024,Credit Card
+T00637,C0024,james jones,Microwave,Appliances,7,223.77,Store-D,Houston,TX,03/18/2024,Credit Card
+T00895,C0129,SUSAN RODRIGUEZ,  Blender  ,Appliances,-4,69.6,Store-A,San Francisco,CA,2024/13/40,Cash
+T00473,C0292,mary lopez,T-Shirt,Apparel,,154.26,Store-A,New York,NY,2024/13/40,Cash
+T00348,C0068,james lopez,Jeans,Apparel,2,124.05,Store-B,Seattle,WA,,Debit Card
+T00506,C0127,richard miller,  T-Shirt  ,Apparel,9,212.74,Store-A,Miami,FL,not-a-date,Cash
+T00640,C0139,michael hernandez,Blender,Appliances,-2,-376.21,Store-A,  Houston  ,TX,not-a-date,Credit Card
+T00688,C0082,jennifer martinez,Coffee Maker,Appliances,-2,147.77,Store-C,Miami,FL,22-Aug-2024,Debit Card
+T00798,C0025,barbara davis,Bookshelf,Furniture,1,418.52,Store-A,Seattle,WA,2024/13/40,Cash
+T00986,C0012,WILLIAM DAVIS,Smartphone,Electronics,5,79.91,Store-A,  Phoenix  ,AZ,2024-02-07,Gift Card
+T00960,C0271,  james davis  ,Monitor,Electronics,3,25.72,Store-B,Phoenix,AZ,10/24/2024,Credit Card
+T00620,C0185,  robert williams  ,Desk,Furniture,7,,Store-D,Dallas,TX,16-Jun-2024,Gift Card
+T00909,C0232,elizabeth williams,Smartphone,Electronics,10,37.1,Store-E,Boston,MA,31-02-2024,Cash
+T00852,C0191,richard smith,Bookshelf,Furniture,5,361.79,Store-A,Boston,MA,09/07/2024,Debit Card
+T00646,C0281,richard rodriguez,Monitor,Electronics,2,-214.97,Store-A,San Francisco,CA,10-Jul-2024,Gift Card
+T00900,C0200,william davis,  Smartphone  ,Electronics,2,459.47,Store-E,Phoenix,AZ,2024-09-24,Credit Card
+T00557,C0192,jennifer johnson,Notebook,Stationery,6,215.8,Store-E,Phoenix,AZ,13-Jul-2024,PayPal
+T00884,C0275,james brown,Notebook,Stationery,10,368.04,Store-A,Houston,TX,02/26/2024,Credit Card
+T00578,C0067,linda hernandez,Desk,Furniture,9,381.44,Store-C,Miami,FL,08/28/2024,PayPal
+T00796,C0289,elizabeth lopez,Laptop,Electronics,2,121.23,Store-B,Seattle,WA,not-a-date,Credit Card
+T00086,C0270,MARY RODRIGUEZ,Blender,Appliances,-3,211.2,Store-E,Phoenix,AZ,not-a-date,PayPal
+T00243,C0275,john miller,Monitor,Electronics,-2,161.37,Store-C,Boston,MA,11/13/2024,PayPal
+T00699,C0210,,Blender,Appliances,7,-470.29,Store-B,Phoenix,AZ,05/01/2024,Debit Card
+T00928,C0138,elizabeth smith,Office Chair,Furniture,3,201.98,Store-E,Los Angeles,CA,2024-05-26,Debit Card
+T00160,C0034,william garcia,Keyboard,Electronics,2,105.58,Store-D,Houston,TX,04/02/2024,Credit Card
+T00525,C0098,  john jones  ,Sneakers,Apparel,9,87.63,Store-D,Boston,MA,2024-09-28,Debit Card
+T00036,C0006,robert martinez,Laptop,Electronics,3,180.64,Store-B,  Seattle  ,WA,2024/13/40,PayPal
+T00541,C0057,,Blender,Appliances,6,324.2,Store-A,Seattle,WA,03/17/2024,Credit Card
+T00171,C0170,PATRICIA HERNANDEZ,  T-Shirt  ,Apparel,5,42.12,Store-D,  Los Angeles  ,CA,31-02-2024,Credit Card
+T00655,C0054,linda lopez,  Smartphone  ,Electronics,8,317.96,Store-A,Miami,FL,12/05/2024,Debit Card
+T00945,C0114,  barbara davis  ,Blender,Appliances,9,194.62,Store-D,Houston,TX,2024/13/40,Credit Card
+T00911,C0209,michael martinez,Desk,Furniture,4,74.94,Store-A,Los Angeles,CA,not-a-date,PayPal
+T00901,C0007,william williams,Office Chair,Furniture,1,170.62,Store-D,Chicago,IL,,Cash
+T00738,C0221,  robert lopez  ,Pen Set,Stationery,,477.59,Store-B,San Francisco,CA,,Gift Card
+T00734,C0113,robert smith,Headphones,Electronics,8,126.72,Store-B,Dallas,TX,2024-04-05,Cash
+T00096,C0283,susan johnson,Office Chair,Furniture,4,470.75,Store-C,Dallas,TX,02/17/2024,Gift Card
+T00564,C0055,mary johnson,  Coffee Maker  ,Appliances,3,321.0,Store-C,New York,NY,,Debit Card
+T00241,C0023,david miller,Pen Set,Stationery,9,449.0,Store-D,San Francisco,CA,,Gift Card
+T00743,C0091,jennifer martinez,Pen Set,Stationery,6,343.17,Store-D,  San Francisco  ,CA,2024-01-18,Cash
+T00864,C0014,linda jones,Keyboard,Electronics,7,487.69,Store-C,Houston,TX,02/28/2024,Gift Card
+T00575,C0169,   ,Laptop,Electronics,1,473.84,Store-D,New York,NY,not-a-date,Debit Card
+T00691,C0017,william brown,T-Shirt,Apparel,1,423.64,Store-A,Seattle,WA,03-Sep-2024,Gift Card
+T00461,C0017,WILLIAM JONES,T-Shirt,Apparel,7,204.67,Store-B,Dallas,TX,31-02-2024,Debit Card
+T00554,C0224,LINDA RODRIGUEZ,Sneakers,Apparel,5,177.89,Store-E,Dallas,TX,01/18/2024,Credit Card
+T00858,C0034,mary anderson,Blender,Appliances,2,,Store-C,Boston,MA,,Credit Card
+T00974,C0139,richard lopez,Bookshelf,Furniture,9,,Store-C,Boston,MA,03-Dec-2024,Debit Card
+T00207,C0234,  jennifer williams  ,Microwave,Appliances,10,367.87,Store-D,Dallas,TX,2024/13/40,Credit Card
+T00393,C0043,michael brown,  Laptop  ,Electronics,3,396.55,Store-B,New York,NY,11/25/2024,Gift Card
+T00795,C0018,robert miller,Smartphone,Electronics,4,372.21,Store-C,  Dallas  ,TX,08/26/2024,Credit Card
+T00871,C0211,richard johnson,Monitor,Electronics,6,76.47,Store-E,New York,NY,08/22/2024,Debit Card
+T00398,C0024,linda garcia,  Sneakers  ,Apparel,2,30.8,Store-E,Miami,FL,13-May-2024,Debit Card
+T00767,C0123,JAMES DAVIS,Sneakers,Apparel,5,143.72,Store-C,San Francisco,CA,2024-07-11,Cash
+T00902,C0037,JENNIFER WILLIAMS,Monitor,Electronics,10,198.92,Store-E,Phoenix,AZ,2024-10-10,Gift Card
+T00218,C0029,,Blender,Appliances,9,193.53,Store-B,Phoenix,AZ,11/09/2024,Credit Card
+T00005,C0203,elizabeth lopez,Smartphone,Electronics,6,37.76,Store-D,  Chicago  ,IL,08-Mar-2024,Gift Card
+T00769,C0044,linda jones,Sneakers,Apparel,3,360.96,Store-C,Phoenix,AZ,02/01/2024,Credit Card
+T00643,C0049,jennifer williams,Laptop,Electronics,8,283.76,Store-B,Phoenix,AZ,08/19/2024,Credit Card
+T00952,C0063,jennifer rodriguez,Microwave,Appliances,4,428.57,Store-D,Dallas,TX,08/08/2024,PayPal
+T00613,C0018,RICHARD DAVIS,Desk,Furniture,3,-121.38,Store-E,Los Angeles,CA,02-Feb-2024,Gift Card
+T00739,C0028,DAVID MARTINEZ,Blender,Appliances,9,76.4,Store-C,Dallas,TX,2024-02-20,Gift Card
+T00547,C0107,james lopez,Microwave,Appliances,6,313.62,Store-E,  Seattle  ,WA,not-a-date,Credit Card
+T00726,C0124,barbara martinez,Notebook,Stationery,8,116.19,Store-D,Phoenix,AZ,2024-07-14,Credit Card
+T00972,C0033,  michael anderson  ,Jeans,Apparel,8,419.97,Store-B,San Francisco,CA,2024-08-01,Credit Card
+T00684,C0257,linda brown,Blender,Appliances,4,232.3,Store-E,Los Angeles,CA,not-a-date,Credit Card
+T00099,C0026,MARY JONES,T-Shirt,Apparel,6,57.56,Store-D,Phoenix,AZ,07/08/2024,Cash
+T00805,C0180,richard rodriguez,Smartphone,Electronics,1,239.43,Store-D,Seattle,WA,not-a-date,PayPal
+T00728,C0051,michael smith,Pen Set,Stationery,10,261.89,Store-A,Boston,MA,31-02-2024,Credit Card
+T00574,C0166,PATRICIA SMITH,Blender,Appliances,2,469.16,Store-D,Seattle,WA,07-Feb-2024,Gift Card
+T00407,C0245,MARY JONES,Microwave,Appliances,3,266.0,Store-B,Seattle,WA,05/27/2024,Gift Card
+T00503,C0151,  patricia jones  ,Monitor,Electronics,9,488.67,Store-D,  Boston  ,MA,23-Aug-2024,Gift Card
+T00048,C0098,LINDA BROWN,Monitor,Electronics,5,140.35,Store-E,San Francisco,CA,2024-03-28,Cash
+T00033,C0193,elizabeth smith,Office Chair,Furniture,2,86.06,Store-B,  Miami  ,FL,12/27/2024,Credit Card
+T00780,C0161,jennifer lopez,T-Shirt,Apparel,2,-188.15,Store-D,Miami,FL,11-Sep-2024,Debit Card
+T00840,C0108,susan williams,  Smartphone  ,Electronics,-2,286.8,Store-A,Houston,TX,not-a-date,Debit Card
+T00201,C0034,mary miller,Desk,Furniture,4,439.11,Store-C,New York,NY,24-Aug-2024,PayPal
+T00135,C0287,ROBERT MILLER,Headphones,Electronics,10,165.59,Store-B,Dallas,TX,2024/13/40,Debit Card
+T00028,C0147,linda hernandez,Pen Set,Stationery,4,142.27,Store-C,Seattle,WA,09/03/2024,Debit Card
+T00934,C0127,SUSAN ANDERSON,Coffee Maker,Appliances,7,200.06,Store-B,San Francisco,CA,19-Dec-2024,PayPal
+T00231,C0161,RICHARD GARCIA,Pen Set,Stationery,5,80.44,Store-B,Seattle,WA,14-Nov-2024,Cash
+T00490,C0255,,Desk,Furniture,10,359.75,Store-C,San Francisco,CA,2024/13/40,PayPal
+T00773,C0147,susan martinez,Headphones,Electronics,6,117.72,Store-C,Chicago,IL,2024-12-08,Cash
+T00379,C0066,  robert garcia  ,Smartphone,Electronics,10,310.39,Store-C,Phoenix,AZ,01-Oct-2024,PayPal
+T00289,C0016,richard smith,T-Shirt,Apparel,5,489.23,Store-C,Dallas,TX,06/13/2024,Credit Card
+T00419,C0243,LINDA MILLER,Pen Set,Stationery,6,73.2,Store-E,Los Angeles,CA,,Debit Card
+T00675,C0192,susan wilson,Sneakers,Apparel,10,155.08,Store-B,Los Angeles,CA,07/09/2024,Cash
+T00392,C0260,susan johnson,  Headphones  ,Electronics,7,169.7,Store-D,Seattle,WA,24-Sep-2024,PayPal
+T00593,C0266,john miller,T-Shirt,Apparel,10,31.5,Store-A,  San Francisco  ,CA,2024-05-27,Cash
+T00499,C0207,JENNIFER MARTINEZ,Monitor,Electronics,3,63.09,Store-A,Dallas,TX,08/10/2024,PayPal
+T00139,C0194,robert hernandez,  Blender  ,Appliances,7,73.89,Store-E,Los Angeles,CA,not-a-date,Cash
+T00063,C0270,  john jones  ,  Monitor  ,Electronics,6,122.78,Store-A,New York,NY,2024-06-17,PayPal
+T00472,C0162,MARY GARCIA,  Desk  ,Furniture,9,216.8,Store-B,Miami,FL,22-Feb-2024,Gift Card
+T00648,C0276,robert lopez,Pen Set,Stationery,3,38.19,Store-A,  New York  ,NY,08/20/2024,Credit Card
+T00129,C0041,robert anderson,Sneakers,Apparel,2,124.28,Store-D,San Francisco,CA,04/23/2024,Cash
+T00140,C0170,david hernandez,Headphones,Electronics,6,308.28,Store-D,  Los Angeles  ,CA,02/09/2024,Gift Card
+T00521,C0215,robert garcia,Bookshelf,Furniture,1,323.72,Store-A,Dallas,TX,02-Jan-2024,Debit Card
+T00839,C0137,susan miller,  Smartphone  ,Electronics,10,499.33,Store-B,  Boston  ,MA,2024/13/40,Credit Card
+T00372,C0253,ROBERT RODRIGUEZ,  Monitor  ,Electronics,2,250.43,Store-C,Dallas,TX,2024/13/40,Gift Card
+T00065,C0233,jennifer miller,Microwave,Appliances,3,318.37,Store-D,  Miami  ,FL,12/04/2024,PayPal
+T00813,C0278,  linda brown  ,Keyboard,Electronics,8,98.39,Store-A,  Dallas  ,TX,03/28/2024,Credit Card
+T00015,C0134,michael hernandez,Jeans,Apparel,10,299.29,Store-C,Los Angeles,CA,05-Jul-2024,PayPal
+T00157,C0146,patricia rodriguez,Jeans,Apparel,6,127.65,Store-A,Dallas,TX,11/10/2024,Gift Card
+T00041,C0220,michael davis,Monitor,Electronics,10,311.12,Store-E,  Boston  ,MA,12/04/2024,Debit Card
+T00493,C0161,BARBARA JOHNSON,Coffee Maker,Appliances,2,371.59,Store-E,Los Angeles,CA,05/02/2024,PayPal
+T00380,C0034,PATRICIA HERNANDEZ,Monitor,Electronics,6,32.94,Store-A,Phoenix,AZ,18-Jan-2024,Credit Card
+T00188,C0207,ELIZABETH MARTINEZ,  Monitor  ,Electronics,6,135.75,Store-E,Houston,TX,,Debit Card
+T00764,C0144,michael williams,Monitor,Electronics,3,63.63,Store-B,Boston,MA,not-a-date,Credit Card
+T00217,C0092,david williams,Microwave,Appliances,4,358.62,Store-C,Boston,MA,31-02-2024,Gift Card
+T00922,C0087,,Notebook,Stationery,9,135.98,Store-C,  Los Angeles  ,CA,2024-07-10,Credit Card
+T00792,C0156,susan lopez,Jeans,Apparel,4,287.25,Store-A,Los Angeles,CA,19-Apr-2024,Debit Card
+T00053,C0124,  john williams  ,T-Shirt,Apparel,4,285.13,Store-E,  Dallas  ,TX,21-Aug-2024,PayPal
+T00879,C0124,elizabeth rodriguez,  Notebook  ,Stationery,4,51.29,Store-C,Chicago,IL,2024-11-25,PayPal
+T00338,C0033,  susan wilson  ,Smartphone,Electronics,3,-318.17,Store-A,  Chicago  ,IL,10/26/2024,Credit Card
+T00749,C0200,SUSAN ANDERSON,Jeans,Apparel,2,7.35,Store-C,Chicago,IL,07/02/2024,Debit Card
+T00720,C0284,john anderson,Keyboard,Electronics,8,64.54,Store-A,Los Angeles,CA,2024/13/40,Debit Card
+T00725,C0233,DAVID DAVIS,Laptop,Electronics,9,316.13,Store-C,Los Angeles,CA,13-Jan-2024,Credit Card
+T00296,C0093,  david davis  ,Office Chair,Furniture,1,452.32,Store-E,  Phoenix  ,AZ,not-a-date,Debit Card
+T00702,C0168,elizabeth brown,Keyboard,Electronics,7,437.61,Store-C,Los Angeles,CA,2024-05-23,Debit Card
+T00252,C0253,james anderson,Monitor,Electronics,8,383.3,Store-E,Los Angeles,CA,06-Aug-2024,PayPal
+T00727,C0249,  jennifer johnson  ,Coffee Maker,Appliances,9,335.15,Store-D,Houston,TX,22-Jul-2024,Credit Card
+T00462,C0284,  DAVID JONES  ,Jeans,Apparel,4,167.78,Store-E,Los Angeles,CA,2024-03-07,PayPal
+T00456,C0282,elizabeth williams,  Bookshelf  ,Furniture,4,156.47,Store-A,Chicago,IL,09/12/2024,Gift Card
+T00271,C0225,,Desk,Furniture,6,129.09,Store-E,New York,NY,04/19/2024,Gift Card
+T00816,C0175,robert davis,Headphones,Electronics,3,24.77,Store-E,Boston,MA,31-02-2024,PayPal
+T00863,C0055,WILLIAM ANDERSON,  Microwave  ,Appliances,1,320.85,Store-C,Los Angeles,CA,23-Mar-2024,PayPal
+T00270,C0275,JAMES SMITH,Office Chair,Furniture,10,484.98,Store-B,Seattle,WA,18-Jun-2024,PayPal
+T00202,C0068,  richard miller  ,Keyboard,Electronics,8,98.27,Store-A,Dallas,TX,04-Mar-2024,Credit Card
+T00162,C0135,jennifer wilson,T-Shirt,Apparel,5,63.44,Store-E,San Francisco,CA,15-Aug-2024,Credit Card
+T00556,C0008,patricia brown,Desk,Furniture,9,302.47,Store-C,  Chicago  ,IL,2024-05-17,PayPal
+T00730,C0235,PATRICIA JONES,Laptop,Electronics,5,343.09,Store-C,Seattle,WA,07-Mar-2024,PayPal
+T00402,C0299,robert martinez,T-Shirt,Apparel,5,88.31,Store-A,Los Angeles,CA,not-a-date,Debit Card
+T00703,C0171,john garcia,Headphones,Electronics,6,225.69,Store-C,Dallas,TX,12/01/2024,Credit Card
+T00477,C0105,PATRICIA SMITH,  Jeans  ,Apparel,8,36.99,Store-B,Boston,MA,2024-04-08,PayPal
+T00822,C0142,james johnson,Coffee Maker,Appliances,7,446.2,Store-B,San Francisco,CA,20-Oct-2024,Gift Card
+T00772,C0041,susan smith,Desk,Furniture,3,367.12,Store-B,Seattle,WA,09/19/2024,Credit Card
+T00106,C0136,richard anderson,Jeans,Apparel,8,174.45,Store-B,Dallas,TX,18-May-2024,Debit Card
+T00566,C0012,ROBERT JOHNSON,Microwave,Appliances,10,7.48,Store-B,Dallas,TX,06/04/2024,Credit Card
+T00390,C0028,,Pen Set,Stationery,1,453.09,Store-B,Dallas,TX,10-Jul-2024,Credit Card
+T00002,C0184,  richard garcia  ,Coffee Maker,Appliances,3,173.42,Store-E,New York,NY,not-a-date,PayPal
+T00995,C0099,richard jones,Sneakers,Apparel,8,446.77,Store-E,  Dallas  ,TX,08-Mar-2024,Cash
+T00371,C0055,LINDA GARCIA,Office Chair,Furniture,-1,460.64,Store-C,Boston,MA,07/07/2024,PayPal
+T00562,C0284,susan wilson,Office Chair,Furniture,3,317.56,Store-C,Phoenix,AZ,not-a-date,Gift Card
+T00932,C0096,WILLIAM GARCIA,Keyboard,Electronics,4,376.13,Store-B,Dallas,TX,2024-12-09,Cash
+T00081,C0228,michael garcia,Jeans,Apparel,10,86.94,Store-D,San Francisco,CA,2024/13/40,Cash
+T00206,C0161,susan smith,Coffee Maker,Appliances,5,29.79,Store-A,  Chicago  ,IL,01/01/2024,Debit Card
+T00035,C0166,linda miller,Office Chair,Furniture,5,460.21,Store-A,Boston,MA,31-02-2024,Cash
+T00943,C0021,  jennifer smith  ,  Keyboard  ,Electronics,2,407.15,Store-C,Houston,TX,04/19/2024,Credit Card
+T00776,C0232,susan miller,Office Chair,Furniture,7,233.51,Store-D,New York,NY,01/28/2024,Cash
+T00509,C0190,elizabeth lopez,Keyboard,Electronics,-5,330.49,Store-B,Houston,TX,2024/13/40,PayPal
+T00428,C0192,  william williams  ,T-Shirt,Apparel,7,187.95,Store-D,  Los Angeles  ,CA,not-a-date,Cash
+T00455,C0254,barbara garcia,Headphones,Electronics,9,261.85,Store-E,San Francisco,CA,2024-10-21,Debit Card
+T00903,C0081,richard miller,Blender,Appliances,9,419.84,Store-E,Chicago,IL,03/03/2024,PayPal
+T00367,C0268,jennifer williams,Notebook,Stationery,3,242.36,Store-C,Los Angeles,CA,2024-05-01,Debit Card
+T00092,C0199,mary smith,Notebook,Stationery,9,160.62,Store-A,Los Angeles,CA,2024/13/40,Gift Card
+T00340,C0250,ELIZABETH MILLER,  Office Chair  ,Furniture,10,-54.48,Store-A,Seattle,WA,23-Feb-2024,PayPal
+T00898,C0100,patricia brown,Smartphone,Electronics,1,149.23,Store-C,Houston,TX,2024/13/40,Debit Card
+T00565,C0231,patricia hernandez,Jeans,Apparel,1,245.83,Store-B,Los Angeles,CA,2024-03-22,Credit Card
+T00346,C0296,richard hernandez,Notebook,Stationery,6,151.1,Store-B,  Seattle  ,WA,09/16/2024,Gift Card
+T00777,C0009,john martinez,Jeans,Apparel,1,409.62,Store-B,San Francisco,CA,31-02-2024,Debit Card
+T00242,C0279,   ,Monitor,Electronics,8,455.49,Store-B,  Phoenix  ,AZ,2024-12-26,Gift Card
+T00014,C0272,james martinez,Blender,Appliances,10,35.17,Store-E,  Chicago  ,IL,2024-03-03,Debit Card
+T00316,C0036,susan davis,Headphones,Electronics,2,234.14,Store-E,Miami,FL,not-a-date,Credit Card
+T00601,C0197,PATRICIA JOHNSON,Pen Set,Stationery,4,405.23,Store-D,Seattle,WA,20-Jan-2024,Credit Card
+T00388,C0063,WILLIAM JONES,Monitor,Electronics,2,415.35,Store-C,Miami,FL,2024/13/40,PayPal
+T00274,C0199,,Keyboard,Electronics,4,99.85,Store-E,San Francisco,CA,2024-10-09,Cash
+T00167,C0049,JENNIFER DAVIS,Coffee Maker,Appliances,-2,262.28,Store-D,  Los Angeles  ,CA,2024/13/40,Debit Card
+T00841,C0241,jennifer martinez,Notebook,Stationery,8,336.36,Store-C,San Francisco,CA,27-Sep-2024,Cash
+T00021,C0117,patricia anderson,Bookshelf,Furniture,2,24.17,Store-B,Houston,TX,2024-05-28,Cash
+T00647,C0266,patricia wilson,Microwave,Appliances,10,75.05,Store-D,Miami,FL,06/24/2024,Debit Card
+T00819,C0094,patricia martinez,Notebook,Stationery,2,438.69,Store-D,Miami,FL,16-Jul-2024,Gift Card
+T00485,C0031,LINDA MARTINEZ,Office Chair,Furniture,3,95.08,Store-B,San Francisco,CA,2024-07-15,Debit Card
+T00500,C0261,  mary johnson  ,Headphones,Electronics,7,328.33,Store-E,Seattle,WA,16-Oct-2024,Credit Card
+T00505,C0131,DAVID WILLIAMS,T-Shirt,Apparel,10,277.18,Store-B,Houston,TX,21-Feb-2024,Debit Card
+T00832,C0189,susan williams,Laptop,Electronics,1,87.67,Store-C,Boston,MA,2024-08-06,Debit Card
+T00244,C0061,RICHARD LOPEZ,Pen Set,Stationery,9,494.31,Store-D,San Francisco,CA,03/04/2024,Gift Card
+T00567,C0254,jennifer lopez,Microwave,Appliances,3,243.38,Store-D,San Francisco,CA,05/06/2024,Cash
+T00876,C0218,john johnson,Laptop,Electronics,9,173.94,Store-C,Dallas,TX,13-Nov-2024,Credit Card
+T00563,C0184,  barbara lopez  ,Keyboard,Electronics,9,43.99,Store-B,New York,NY,09/27/2024,PayPal
+T00077,C0089,SUSAN GARCIA,  Desk  ,Furniture,9,35.63,Store-D,Dallas,TX,09/17/2024,Cash
+T00687,C0176,barbara davis,Bookshelf,Furniture,2,348.39,Store-D,Seattle,WA,23-Aug-2024,Gift Card
+T00958,C0213,ELIZABETH ANDERSON,Headphones,Electronics,5,368.79,Store-A,Houston,TX,2024-10-16,Gift Card
+T00190,C0029,linda wilson,Sneakers,Apparel,4,457.15,Store-B,  Miami  ,FL,2024/13/40,Gift Card
+T00783,C0275,jennifer davis,Laptop,Electronics,10,77.33,Store-B,Dallas,TX,2024-10-20,Cash
+T00976,C0249,john brown,Jeans,Apparel,5,454.5,Store-C,Miami,FL,25-Mar-2024,PayPal
+T00700,C0258,william lopez,Coffee Maker,Appliances,1,396.51,Store-C,  Houston  ,TX,06-Apr-2024,PayPal
+T00476,C0170,  robert wilson  ,Coffee Maker,Appliances,1,488.9,Store-B,Dallas,TX,11/08/2024,Gift Card
+T00682,C0042,  elizabeth brown  ,Office Chair,Furniture,7,208.1,Store-D,Los Angeles,CA,06/20/2024,Debit Card
+T00511,C0261,susan smith,Headphones,Electronics,2,279.31,Store-B,San Francisco,CA,2024-09-22,PayPal
+T00059,C0238,JENNIFER MARTINEZ,Jeans,Apparel,4,311.68,Store-C,Dallas,TX,2024-02-05,Credit Card
+T00475,C0152,  elizabeth johnson  ,Laptop,Electronics,2,370.27,Store-D,Miami,FL,,Debit Card
+T00561,C0220,  michael anderson  ,  Office Chair  ,Furniture,4,198.72,Store-D,Miami,FL,13-Mar-2024,Gift Card
+T00857,C0213,robert williams,Headphones,Electronics,8,-69.29,Store-D,Dallas,TX,2024-03-12,Cash
+T00748,C0114,  james brown  ,Smartphone,Electronics,9,256.83,Store-A,Phoenix,AZ,2024-08-07,Credit Card
+T00253,C0090,william garcia,Bookshelf,Furniture,9,241.77,Store-A,Miami,FL,2024-08-11,Credit Card
+T00022,C0020,robert williams,  T-Shirt  ,Apparel,9,18.66,Store-D,Boston,MA,2024-06-14,PayPal
+T00460,C0286,barbara miller,  Notebook  ,Stationery,2,97.98,Store-B,Seattle,WA,2024-03-10,PayPal
+T00277,C0259,mary williams,Sneakers,Apparel,10,232.07,Store-B,Los Angeles,CA,15-Oct-2024,Cash
+T00956,C0021,james wilson,Desk,Furniture,6,320.53,Store-C,Dallas,TX,2024-04-13,Gift Card
+T00386,C0019,linda davis,Bookshelf,Furniture,3,126.57,Store-C,  Phoenix  ,AZ,26-May-2024,Gift Card
+T00806,C0241,linda miller,  Coffee Maker  ,Appliances,4,359.23,Store-C,Boston,MA,2024/13/40,Gift Card
+T00344,C0122,  patricia wilson  ,Bookshelf,Furniture,6,374.81,Store-B,Seattle,WA,31-02-2024,Credit Card
+T00770,C0175,  SUSAN JOHNSON  ,Bookshelf,Furniture,2,401.72,Store-E,  Los Angeles  ,CA,,Credit Card
+T00131,C0009,david smith,Pen Set,Stationery,-1,143.78,Store-E,  Houston  ,TX,not-a-date,Cash
+T00872,C0031,ROBERT SMITH,Desk,Furniture,4,474.83,Store-E,Phoenix,AZ,04-Jul-2024,Debit Card
+T00088,C0279,james garcia,Keyboard,Electronics,8,-104.79,Store-A,Los Angeles,CA,10-Apr-2024,Credit Card
+T00331,C0166,michael lopez,Office Chair,Furniture,2,461.73,Store-A,Houston,TX,,Credit Card
+T00467,C0085,william wilson,Desk,Furniture,9,187.52,Store-E,  Seattle  ,WA,31-02-2024,Cash
+T00122,C0030,robert anderson,Sneakers,Apparel,3,239.39,Store-D,San Francisco,CA,03/13/2024,Cash
+T00861,C0165,richard davis,Pen Set,Stationery,2,373.6,Store-B,Miami,FL,01/15/2024,Credit Card
